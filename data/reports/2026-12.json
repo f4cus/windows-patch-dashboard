@@ -1,0 +1,289 @@
+{
+  "schemaVersion": "1.1.0",
+  "reportMonth": "2026-12",
+  "patchTuesdayDate": "2026-12-08",
+  "generatedAt": "2026-12-09T02:36:07.214440Z",
+  "status": "generated",
+  "updates": [
+    {
+      "kb": "NO PUBLICADO",
+      "os": {
+        "family": "Windows Server",
+        "version": "2012",
+        "channel": "ESU",
+        "displayName": "Windows Server 2012 (ESU)"
+      },
+      "updateType": "unknown",
+      "releaseDate": null,
+      "changesSummary": "Microsoft finalizó el programa de Actualizaciones de Seguridad Extendidas (ESU) el 13/10/2026. Se recomienda migrar a una versión compatible de Windows Server.",
+      "resolvedIssuesSummary": "No disponible: no hay una actualización que evaluar.",
+      "knownIssuesSummary": "No disponible: no hay una actualización que evaluar.",
+      "knownIssuesStatus": "unknown",
+      "supersededBy": null,
+      "sources": [
+        {
+          "type": "msrc",
+          "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+          "retrievedAt": "2026-12-09T02:36:02.907613Z"
+        },
+        {
+          "type": "lifecycle",
+          "url": "https://learn.microsoft.com/es-es/windows-server/get-started/extended-security-updates-overview",
+          "retrievedAt": "2026-11-10T20:45:35.203781Z"
+        },
+        {
+          "type": "lifecycle",
+          "url": "https://support.microsoft.com/es-es/servicing/os/server-2012/2026/10/kb5126835-windows-server-2012-mr",
+          "retrievedAt": "2026-11-10T20:45:37.516553Z"
+        }
+      ],
+      "publicationStatus": "not-published",
+      "lifecycle": {
+        "status": "esu-ended",
+        "endedOn": "2026-10-13"
+      }
+    },
+    {
+      "kb": "NO PUBLICADO",
+      "os": {
+        "family": "Windows Server",
+        "version": "2012 R2",
+        "channel": "ESU",
+        "displayName": "Windows Server 2012 R2 (ESU)"
+      },
+      "updateType": "unknown",
+      "releaseDate": null,
+      "changesSummary": "Microsoft finalizó el programa de Actualizaciones de Seguridad Extendidas (ESU) el 13/10/2026. Se recomienda migrar a una versión compatible de Windows Server.",
+      "resolvedIssuesSummary": "No disponible: no hay una actualización que evaluar.",
+      "knownIssuesSummary": "No disponible: no hay una actualización que evaluar.",
+      "knownIssuesStatus": "unknown",
+      "supersededBy": null,
+      "sources": [
+        {
+          "type": "msrc",
+          "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+          "retrievedAt": "2026-12-09T02:36:02.907613Z"
+        },
+        {
+          "type": "lifecycle",
+          "url": "https://learn.microsoft.com/es-es/windows-server/get-started/extended-security-updates-overview",
+          "retrievedAt": "2026-11-10T20:45:35.203781Z"
+        },
+        {
+          "type": "lifecycle",
+          "url": "https://support.microsoft.com/es-es/servicing/os/windows-8-1/2026/10/kb5126836-windows-8-1-mr",
+          "retrievedAt": "2026-11-10T20:45:40.181229Z"
+        }
+      ],
+      "publicationStatus": "not-published",
+      "lifecycle": {
+        "status": "esu-ended",
+        "endedOn": "2026-10-13"
+      }
+    },
+    {
+      "kb": "KB5134786",
+      "os": {
+        "family": "Windows Server",
+        "version": "2016",
+        "channel": null,
+        "displayName": "Windows Server 2016"
+      },
+      "updateType": "security",
+      "releaseDate": "2026-12-08",
+      "changesSummary": "[Windows PowerShell] Esta actualización mejora la seguridad de los puntos de conexión remotos restringidos de Windows PowerShell, incluidos los puntos de conexión de Administración justa suficiente (JEA) y los restringidos por App Control for Business (WDAC). Como resultado, algunas secuencias de comandos que reutilizan la misma sesión remota podrían producir el error \"No se admite la creación de canalizaciones anidadas\". Para evitar este problema, recopile la salida del primer comando antes de ejecutar el siguiente comando o use una sesión independiente. Los puntos de conexión FullLanguage y el comportamiento de depuración remota existente no cambian. Para obtener más información, consulte Solicitudes de canalización anidada en puntos de conexión remotos restringidos de Windows PowerShell .",
+      "resolvedIssuesSummary": "[Compatibilidad de aplicaciones] Corregido: Esta actualización soluciona un problema que impide la ejecución de macros de PerfectScript en WordPerfect Office 2021. Al ejecutar una macro, es posible que se abra una segunda instancia de WordPerfect y que la macro no se complete. [Arranque seguro] Corregido: Esta actualización soluciona un problema que podía provocar que determinados dispositivos Toshiba entraran en un bucle de reinicio continuo durante las actualizaciones del certificado de arranque seguro. [Impresión] Esta actualización soluciona un problema por el que la impresión podría fallar en documentos que contienen imágenes con un alto o ancho de cero. El problema se ha observado al imprimir documentos de Microsoft Word con la Interfaz de dispositivo gráfico (GDI) de Windows, pero otras aplicaciones también pueden verse afectadas.",
+      "knownIssuesSummary": "Microsoft no está al tanto de ningún problema con respecto a esta actualización.",
+      "knownIssuesStatus": "none",
+      "supersededBy": null,
+      "sources": [
+        {
+          "type": "msrc",
+          "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+          "retrievedAt": "2026-12-09T02:36:02.907613Z"
+        },
+        {
+          "type": "microsoft-support",
+          "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5134786-windows-10-1607-security-update",
+          "retrievedAt": "2026-12-09T02:36:06.474961Z"
+        }
+      ],
+      "publicationStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5134786-windows-10-1607-security-update",
+        "checkedAt": "2026-12-09T02:36:06.474961Z"
+      }
+    },
+    {
+      "kb": "KB5134640",
+      "os": {
+        "family": "Windows Server",
+        "version": "2019",
+        "channel": null,
+        "displayName": "Windows Server 2019"
+      },
+      "updateType": "security",
+      "releaseDate": "2026-12-08",
+      "changesSummary": "[Windows PowerShell] Esta actualización mejora la seguridad de los puntos de conexión remotos restringidos de Windows PowerShell, incluidos los puntos de conexión de Administración justa suficiente (JEA) y los restringidos por App Control for Business (WDAC). Como resultado, algunas secuencias de comandos que reutilizan la misma sesión remota podrían producir el error \"No se admite la creación de canalizaciones anidadas\". Para evitar este problema, recopile la salida del primer comando antes de ejecutar el siguiente comando o use una sesión independiente. Los puntos de conexión FullLanguage y el comportamiento de depuración remota existente no cambian. Para obtener más información, consulte Solicitudes de canalización anidada en puntos de conexión remotos restringidos de Windows PowerShell .",
+      "resolvedIssuesSummary": "[Autenticación] Corregido : esta actualización soluciona un problema que afecta al Servicio de subsistema de autoridad de seguridad local (LSASS) en los controladores de dominio. El uso de memoria LSASS podría aumentar con el tiempo, lo que podría provocar un error en la autenticación y la replicación. [Compatibilidad de aplicaciones] Corregido : esta actualización soluciona un problema que impide que las macros de PerfectScript se ejecuten en WordPerfect Office 2021. Al ejecutar una macro, es posible que se abra otra instancia de WordPerfect y que la macro no se complete. [Arranque seguro] Corregido : Esta actualización soluciona un problema que afecta a determinados dispositivos durante las actualizaciones de certificados de arranque seguro. Los dispositivos afectados pueden entrar en un bucle de reinicio continuo. Esta actualización soluciona un problema que impide que algunos dispositivos con información incompleta del fabricante se identifiquen correctamente para las actualizaciones de arranque seguro. [SQL Server (problema conocido)] Corregido : esta actualización soluciona un problema por el que las conexiones de servidor vinculado de SQL Server podían permanecer abiertas después de completar las consultas, lo que podía provocar que las conexiones se acumularan y degradaran el rendimiento del servidor con el tiempo. [Impresión] Esta actualización soluciona un problema por el que la impresión podría fallar en documentos que contienen imágenes con un alto o ancho de cero. El problema se ha observado al imprimir documentos de Microsoft Word con la Interfaz de dispositivo gráfico (GDI) de Windows, pero otras aplicaciones también pueden verse afectadas.",
+      "knownIssuesSummary": "Microsoft no está al tanto de ningún problema con respecto a esta actualización.",
+      "knownIssuesStatus": "none",
+      "supersededBy": null,
+      "sources": [
+        {
+          "type": "msrc",
+          "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+          "retrievedAt": "2026-12-09T02:36:02.907613Z"
+        },
+        {
+          "type": "microsoft-support",
+          "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5134640-windows-10-1809-security-update",
+          "retrievedAt": "2026-12-09T02:36:06.254626Z"
+        }
+      ],
+      "publicationStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5134640-windows-10-1809-security-update",
+        "checkedAt": "2026-12-09T02:36:06.254626Z"
+      }
+    },
+    {
+      "kb": "KB5133464",
+      "os": {
+        "family": "Windows Server",
+        "version": "2022",
+        "channel": null,
+        "displayName": "Windows Server 2022"
+      },
+      "updateType": "security",
+      "releaseDate": "2026-12-08",
+      "changesSummary": "[Compatibility] This update improves compatibility with WordPerfect Office 2021, helping PerfectScript macros run successfully without opening an additional application instance. [Device] This security update improves Windows Performance Monitor by strengthening file-path validation when importing Data Collector Sets. It helps prevent unauthorized file operations while maintaining support for local file collection. [Registry] This update improves registry management on Windows Server 2022 by preventing excessive registry growth when applications repeatedly request the on-screen keyboard. [SecureBoot] This update improves device identification for Secure Boot certificate updates, helping Windows recognize some devices with incomplete manufacturer information when determining update eligibility. [Windows PowerShell] This update improves security for constrained Windows PowerShell remoting endpoints, including Just Enough Administration (JEA) endpoints and endpoints constrained by App Control for Business (WDAC). As a result, some command sequences that reuse the same remote session might fail with the error, \"Creation of nested pipelines is not supported.\" To avoid this issue, collect the output from the first command before running the next command, or use a separate session. FullLanguage endpoints and existing remote-debugging behavior are unchanged. For more information, see Nested pipeline requests on constrained Windows PowerShell remoting endpoints .",
+      "resolvedIssuesSummary": "[Printing] This update addresses an issue where printing might fail for documents containing images with a height or width of zero. The issue was observed when printing Microsoft Word documents using Windows Graphics Device Interface (GDI), but other applications might also be affected. [SQL Server (known issue)] Fixed: This update addresses an issue where SQL Server linked server connections might remain open after queries complete, which could cause connections to accumulate and degrade server performance over time.",
+      "knownIssuesSummary": "Windows Server Update Services (WSUS) does not display error details After installing KB5070884 or later updates, Windows Server Update Services (WSUS) does not display synchronization error details within its error reporting. This functionality is temporarily removed to address the Remote Code Execution Vulnerability, CVE-2025-59287 .",
+      "knownIssuesStatus": "open",
+      "supersededBy": null,
+      "sources": [
+        {
+          "type": "msrc",
+          "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+          "retrievedAt": "2026-12-09T02:36:02.907613Z"
+        },
+        {
+          "type": "microsoft-support",
+          "url": "https://support.microsoft.com/en-us/servicing/os/windows-server/2026/12/kb5133464-windows-server-2022-security-update",
+          "retrievedAt": "2026-12-09T02:36:05.791935Z"
+        }
+      ],
+      "publicationStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "url": "https://support.microsoft.com/en-us/servicing/os/windows-server/2026/12/kb5133464-windows-server-2022-security-update",
+        "checkedAt": "2026-12-09T02:36:05.791935Z"
+      }
+    },
+    {
+      "kb": "KB5134635",
+      "os": {
+        "family": "Windows Server",
+        "version": "2025",
+        "channel": null,
+        "displayName": "Windows Server 2025"
+      },
+      "updateType": "security",
+      "releaseDate": "2026-12-08",
+      "changesSummary": "[Device] This security update improves Windows Performance Monitor by strengthening file-path validation when importing Data Collector Sets. It helps prevent unauthorized file operations while maintaining support for local file collection. [Secure Boot] This update improves device identification for Secure Boot certificate updates, helping Windows recognize some devices with incomplete manufacturer information when determining update eligibility. [Windows PowerShell] This update improves security for constrained Windows PowerShell remoting endpoints, including Just Enough Administration (JEA) endpoints and endpoints constrained by App Control for Business (WDAC). As a result, some command sequences that reuse the same remote session might fail with the error, \"Creation of nested pipelines is not supported.\" To avoid this issue, collect the output from the first command before running the next command, or use a separate session. FullLanguage endpoints and existing remote-debugging behavior are unchanged. For more information, see Nested pipeline requests on constrained Windows PowerShell remoting endpoints .",
+      "resolvedIssuesSummary": "[Printing] This update addresses an issue where printing might fail for documents containing images with a height or width of zero. The issue was observed when printing Microsoft Word documents using Windows Graphics Device Interface (GDI), but other applications might also be affected. [SQL Server (known issue)] Fixed: This update addresses an issue where SQL Server linked server connections might remain open after queries complete, which could cause connections to accumulate and degrade server performance over time.",
+      "knownIssuesSummary": "Windows Server Update Services (WSUS) does not display error details After installing KB5070881 or later updates, Windows Server Update Services (WSUS) does not display synchronization error details within its error reporting. This functionality is temporarily removed to address the Remote Code Execution Vulnerability, CVE-2025-59287 .",
+      "knownIssuesStatus": "open",
+      "supersededBy": null,
+      "sources": [
+        {
+          "type": "msrc",
+          "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+          "retrievedAt": "2026-12-09T02:36:02.907613Z"
+        },
+        {
+          "type": "microsoft-support",
+          "url": "https://support.microsoft.com/en-us/servicing/os/windows-server/2026/12/kb5134635-windows-server-2025-security-update",
+          "retrievedAt": "2026-12-09T02:36:06.108909Z"
+        }
+      ],
+      "publicationStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "url": "https://support.microsoft.com/en-us/servicing/os/windows-server/2026/12/kb5134635-windows-server-2025-security-update",
+        "checkedAt": "2026-12-09T02:36:06.108909Z"
+      }
+    },
+    {
+      "kb": "KB5135566",
+      "os": {
+        "family": "Windows 11",
+        "version": "24H2/25H2/26H2",
+        "channel": null,
+        "displayName": "Windows 11 24H2/25H2/26H2"
+      },
+      "updateType": "security",
+      "releaseDate": "2026-12-08",
+      "changesSummary": "[Windows PowerShell] This update improves security for constrained Windows PowerShell remoting endpoints, including Just Enough Administration (JEA) endpoints and endpoints constrained by App Control for Business (WDAC). As a result, some command sequences that reuse the same remote session might fail with the error, \"Creation of nested pipelines is not supported.\" To avoid this issue, collect the output from the first command before running the next command, or use a separate session. FullLanguage endpoints and existing remote-debugging behavior are unchanged. For more information, see Nested pipeline requests on constrained Windows PowerShell remoting endpoints .",
+      "resolvedIssuesSummary": "[Secure Boot] This update includes additional high confidence device targeting data, increasing coverage of devices eligible to automatically receive new Secure Boot certificates . Certificate deployment via Windows updates continues across supported PCs and non-managed business devices in the coming months. Fixed: This update addresses an issue where devices with incomplete manufacturer information might not be correctly identified for Secure Boot updates. [Copilot key] This update fixes an issue where the Copilot key for new users might open Settings instead of Microsoft 365 Copilot. The key now opens Microsoft 365 Copilot as expected. [Setup (known issue)] Fixed : This update addresses an issue where some devices with PxHlpa64.sys driver version 3.1.16 or earlier might fail to start when virtualization-based security (VBS) is enabled. Affected devices might restart repeatedly, stop responding at the Windows logo, or enter Automatic Repair or the Windows recovery screen. [SQL Server (known issue)] Fixed : This update addresses an issue where SQL Server linked server connections might remain open after queries complete, which could cause connections to accumulate and degrade server performance over time. [Printing] This update addresses an issue where printing might fail for documents containing images with a height or width of zero. The issue was observed when printing Microsoft Word documents using Windows Graphics Device Interface (GDI), but other applications might also be affected.",
+      "knownIssuesSummary": "Files synced through Autodesk Desktop Connector might become unreadable Symptoms After installing this update, some devices using Autodesk Desktop Connector might experience issues when synchronizing updated files from the cloud. This issue can occur when an existing cloud file is updated to a new version with a larger file size. Although Autodesk Desktop Connector might indicate that the file has synchronized successfully, portions of the downloaded file might be unreadable. Users might encounter a file-opening or corruption error in Revit or other applications (such as \"Data in File... is corrupt\") while using Desktop Connector on an updated Windows device. As a result, downloaded files might not open or function as expected. Workaround A mitigation is available for enterprise devices. To request this mitigation, organizations can contact Microsoft Support for business and open a support case through Engage Center using the following details: Product : Windows SDK for Windows 11 Problem type : System Services Development Problem subtype : Cloud Filter API Request : Workaround from internal KB5138279 Next Steps : Microsoft is investigating this issue and will provide more information when it becomes available.",
+      "knownIssuesStatus": "open",
+      "supersededBy": null,
+      "sources": [
+        {
+          "type": "msrc",
+          "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+          "retrievedAt": "2026-12-09T02:36:02.907613Z"
+        },
+        {
+          "type": "microsoft-support",
+          "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update",
+          "retrievedAt": "2026-12-09T02:36:06.872959Z"
+        }
+      ],
+      "publicationStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update",
+        "checkedAt": "2026-12-09T02:36:06.872959Z"
+      }
+    },
+    {
+      "kb": "KB5135564",
+      "os": {
+        "family": "Windows 11",
+        "version": "26H1",
+        "channel": null,
+        "displayName": "Windows 11 26H1"
+      },
+      "updateType": "security",
+      "releaseDate": "2026-12-08",
+      "changesSummary": "[Arranque seguro] Esta actualización incluye datos adicionales de segmentación de dispositivos de alta confianza, lo que aumenta la cobertura de los dispositivos elegibles para recibir automáticamente nuevos certificados de arranque seguro . La implementación de certificados a través de actualizaciones de Windows continuará en los PC compatibles y dispositivos empresariales no administrados en los próximos meses. [Windows PowerShell] Esta actualización mejora la seguridad de los puntos de conexión remotos restringidos de Windows PowerShell, incluidos los puntos de conexión de Administración justa suficiente (JEA) y los restringidos por App Control for Business (WDAC). Como resultado, algunas secuencias de comandos que reutilizan la misma sesión remota podrían producir el error \"No se admite la creación de canalizaciones anidadas\". Para evitar este problema, recopile la salida del primer comando antes de ejecutar el siguiente comando o use una sesión independiente. Los puntos de conexión FullLanguage y el comportamiento de depuración remota existente no cambian. Para obtener más información, consulte Solicitudes de canalización anidada en puntos de conexión remotos restringidos de Windows PowerShell .",
+      "resolvedIssuesSummary": "[SQL Server (problema conocido)] Corregido : esta actualización soluciona un problema por el que las conexiones de servidor vinculado de SQL Server podían permanecer abiertas después de completar las consultas, lo que podía provocar que las conexiones se acumularan y degradaran el rendimiento del servidor con el tiempo. [Impresión] Esta actualización soluciona un problema por el que la impresión podría fallar en documentos que contienen imágenes con un alto o ancho de cero. El problema se ha observado al imprimir documentos de Microsoft Word con la Interfaz de dispositivo gráfico (GDI) de Windows, pero otras aplicaciones también pueden verse afectadas.",
+      "knownIssuesSummary": "Microsoft no está al tanto de ningún problema con respecto a esta actualización.",
+      "knownIssuesStatus": "none",
+      "supersededBy": null,
+      "sources": [
+        {
+          "type": "msrc",
+          "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+          "retrievedAt": "2026-12-09T02:36:02.907613Z"
+        },
+        {
+          "type": "microsoft-support",
+          "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5135564-windows-11-26h1-security-update",
+          "retrievedAt": "2026-12-09T02:36:06.674449Z"
+        }
+      ],
+      "publicationStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5135564-windows-11-26h1-security-update",
+        "checkedAt": "2026-12-09T02:36:06.674449Z"
+      }
+    }
+  ]
+}
