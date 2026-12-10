@@ -2,8 +2,8 @@
   "schemaVersion": "1.1.0",
   "reportMonth": "2026-12",
   "patchTuesdayDate": "2026-12-08",
-  "generatedAt": "2026-12-10T02:28:50.330929Z",
-  "status": "generated",
+  "generatedAt": "2026-12-10T20:46:28.685789Z",
+  "status": "partial",
   "updates": [
     {
       "kb": "NO PUBLICADO",
@@ -24,7 +24,7 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T02:28:44.192163Z"
+          "retrievedAt": "2026-12-10T20:46:17.475324Z"
         },
         {
           "type": "lifecycle",
@@ -62,7 +62,7 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T02:28:44.192163Z"
+          "retrievedAt": "2026-12-10T20:46:17.475324Z"
         },
         {
           "type": "lifecycle",
@@ -95,24 +95,58 @@
       "resolvedIssuesSummary": "[Compatibilidad de aplicaciones] Corregido: Esta actualización soluciona un problema que impide la ejecución de macros de PerfectScript en WordPerfect Office 2021. Al ejecutar una macro, es posible que se abra una segunda instancia de WordPerfect y que la macro no se complete. [Arranque seguro] Corregido: Esta actualización soluciona un problema que podía provocar que determinados dispositivos Toshiba entraran en un bucle de reinicio continuo durante las actualizaciones del certificado de arranque seguro. [Impresión] Esta actualización soluciona un problema por el que la impresión podría fallar en documentos que contienen imágenes con un alto o ancho de cero. El problema se ha observado al imprimir documentos de Microsoft Word con la Interfaz de dispositivo gráfico (GDI) de Windows, pero otras aplicaciones también pueden verse afectadas.",
       "knownIssuesSummary": "Microsoft no está al tanto de ningún problema con respecto a esta actualización.",
       "knownIssuesStatus": "none",
-      "supersededBy": null,
+      "supersededBy": "KB5143581",
       "sources": [
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T02:28:44.192163Z"
+          "retrievedAt": "2026-12-10T20:46:17.475324Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5134786-windows-10-1607-security-update",
-          "retrievedAt": "2026-12-10T02:28:49.208650Z"
+          "retrievedAt": "2026-12-10T20:46:23.047533Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5134786-windows-10-1607-security-update",
-        "checkedAt": "2026-12-10T02:28:49.208650Z"
+        "checkedAt": "2026-12-10T20:46:23.047533Z"
+      }
+    },
+    {
+      "kb": "KB5143581",
+      "os": {
+        "family": "Windows Server",
+        "version": "2016",
+        "channel": null,
+        "displayName": "Windows Server 2016"
+      },
+      "updateType": "oob",
+      "releaseDate": "2026-12-10",
+      "changesSummary": "No disponible: Microsoft Support no expuso cambios verificables en una sección compatible.",
+      "resolvedIssuesSummary": "No disponible: Microsoft Support no documentó correcciones verificables en una sección compatible.",
+      "knownIssuesSummary": "Microsoft is not currently aware of any issues with this update.",
+      "knownIssuesStatus": "none",
+      "supersededBy": null,
+      "sources": [
+        {
+          "type": "msrc",
+          "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+        },
+        {
+          "type": "microsoft-support",
+          "url": "https://support.microsoft.com/en-us/servicing/os/windows-10/2026/12/kb5143581-windows-10-1607-security-update",
+          "retrievedAt": "2026-12-10T20:46:27.174897Z"
+        }
+      ],
+      "publicationStatus": "partial",
+      "verification": {
+        "status": "verified",
+        "url": "https://support.microsoft.com/en-us/servicing/os/windows-10/2026/12/kb5143581-windows-10-1607-security-update",
+        "checkedAt": "2026-12-10T20:46:27.174897Z"
       }
     },
     {
@@ -129,24 +163,58 @@
       "resolvedIssuesSummary": "[Autenticación] Corregido : esta actualización soluciona un problema que afecta al Servicio de subsistema de autoridad de seguridad local (LSASS) en los controladores de dominio. El uso de memoria LSASS podría aumentar con el tiempo, lo que podría provocar un error en la autenticación y la replicación. [Compatibilidad de aplicaciones] Corregido : esta actualización soluciona un problema que impide que las macros de PerfectScript se ejecuten en WordPerfect Office 2021. Al ejecutar una macro, es posible que se abra otra instancia de WordPerfect y que la macro no se complete. [Arranque seguro] Corregido : Esta actualización soluciona un problema que afecta a determinados dispositivos durante las actualizaciones de certificados de arranque seguro. Los dispositivos afectados pueden entrar en un bucle de reinicio continuo. Esta actualización soluciona un problema que impide que algunos dispositivos con información incompleta del fabricante se identifiquen correctamente para las actualizaciones de arranque seguro. [SQL Server (problema conocido)] Corregido : esta actualización soluciona un problema por el que las conexiones de servidor vinculado de SQL Server podían permanecer abiertas después de completar las consultas, lo que podía provocar que las conexiones se acumularan y degradaran el rendimiento del servidor con el tiempo. [Impresión] Esta actualización soluciona un problema por el que la impresión podría fallar en documentos que contienen imágenes con un alto o ancho de cero. El problema se ha observado al imprimir documentos de Microsoft Word con la Interfaz de dispositivo gráfico (GDI) de Windows, pero otras aplicaciones también pueden verse afectadas.",
       "knownIssuesSummary": "Microsoft no está al tanto de ningún problema con respecto a esta actualización.",
       "knownIssuesStatus": "none",
-      "supersededBy": null,
+      "supersededBy": "KB5143582",
       "sources": [
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T02:28:44.192163Z"
+          "retrievedAt": "2026-12-10T20:46:17.475324Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5134640-windows-10-1809-security-update",
-          "retrievedAt": "2026-12-10T02:28:48.790860Z"
+          "retrievedAt": "2026-12-10T20:46:22.686865Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5134640-windows-10-1809-security-update",
-        "checkedAt": "2026-12-10T02:28:48.790860Z"
+        "checkedAt": "2026-12-10T20:46:22.686865Z"
+      }
+    },
+    {
+      "kb": "KB5143582",
+      "os": {
+        "family": "Windows Server",
+        "version": "2019",
+        "channel": null,
+        "displayName": "Windows Server 2019"
+      },
+      "updateType": "oob",
+      "releaseDate": "2026-12-10",
+      "changesSummary": "[Internet Information Services (IIS)] Security: This out-of-band update addresses CVE-2026-105519 , a vulnerability in IIS that could allow an unauthenticated attacker to bypass certain application access restrictions. Note: This update is separate from the cumulative update for .NET Framework released on December 8, 2026, which addresses CVE-2026-142748 . Install the latest applicable Windows and .NET Framework security updates for your configuration to ensure both vulnerabilities are addressed. To learn more about this vulnerability and recommended actions, see CVE-2026-105519 customer guidance .",
+      "resolvedIssuesSummary": "No disponible: Microsoft Support no documentó correcciones verificables en una sección compatible.",
+      "knownIssuesSummary": "Microsoft is not currently aware of any issues with this update.",
+      "knownIssuesStatus": "none",
+      "supersededBy": null,
+      "sources": [
+        {
+          "type": "msrc",
+          "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+        },
+        {
+          "type": "microsoft-support",
+          "url": "https://support.microsoft.com/en-us/servicing/os/windows-10/2026/12/kb5143582-windows-10-1809-security-update",
+          "retrievedAt": "2026-12-10T20:46:27.855325Z"
+        }
+      ],
+      "publicationStatus": "partial",
+      "verification": {
+        "status": "verified",
+        "url": "https://support.microsoft.com/en-us/servicing/os/windows-10/2026/12/kb5143582-windows-10-1809-security-update",
+        "checkedAt": "2026-12-10T20:46:27.855325Z"
       }
     },
     {
@@ -163,24 +231,58 @@
       "resolvedIssuesSummary": "[Impresión] Esta actualización soluciona un problema por el que la impresión podría fallar en documentos que contienen imágenes con un alto o ancho de cero. El problema se ha observado al imprimir documentos de Microsoft Word con la Interfaz de dispositivo gráfico (GDI) de Windows, pero otras aplicaciones también pueden verse afectadas. [SQL Server (problema conocido)] Corregido: esta actualización soluciona un problema por el que las conexiones de servidor vinculado de SQL Server podían permanecer abiertas después de completar las consultas, lo que podía provocar que las conexiones se acumularan y degradaran el rendimiento del servidor con el tiempo.",
       "knownIssuesSummary": "Windows Server Update Services (WSUS) no muestra detalles del error Después de instalar KB5070884 o actualizaciones posteriores, Windows Server Update Services (WSUS) no muestra los detalles del error de sincronización en su informe de errores. Esta funcionalidad se quita temporalmente para abordar la vulnerabilidad de ejecución remota de código, CVE-2025-59287 .",
       "knownIssuesStatus": "open",
-      "supersededBy": null,
+      "supersededBy": "KB5143584",
       "sources": [
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T02:28:44.192163Z"
+          "retrievedAt": "2026-12-10T20:46:17.475324Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5133464-windows-server-2022-security-update",
-          "retrievedAt": "2026-12-10T02:28:48.279443Z"
+          "retrievedAt": "2026-12-10T20:46:21.656722Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5133464-windows-server-2022-security-update",
-        "checkedAt": "2026-12-10T02:28:48.279443Z"
+        "checkedAt": "2026-12-10T20:46:21.656722Z"
+      }
+    },
+    {
+      "kb": "KB5143584",
+      "os": {
+        "family": "Windows Server",
+        "version": "2022",
+        "channel": null,
+        "displayName": "Windows Server 2022"
+      },
+      "updateType": "oob",
+      "releaseDate": "2026-12-10",
+      "changesSummary": "[Internet Information Services (IIS)] Security: This out-of-band update addresses CVE-2026-105519 , a vulnerability in IIS that could allow an unauthenticated attacker to bypass certain application access restrictions. Note: This update is separate from the cumulative update for .NET Framework released on December 8, 2026, which addresses CVE-2026-142748 . Install the latest applicable Windows and .NET Framework security updates for your configuration to ensure both vulnerabilities are addressed. To learn more about this vulnerability and recommended actions, see CVE-2026-105519 customer guidance .",
+      "resolvedIssuesSummary": "No disponible: Microsoft Support no documentó correcciones verificables en una sección compatible.",
+      "knownIssuesSummary": "Windows Server Update Services (WSUS) does not display error details After installing KB5070884 or later updates, Windows Server Update Services (WSUS) does not display synchronization error details within its error reporting. This functionality is temporarily removed to address the Remote Code Execution Vulnerability, CVE-2025-59287 .",
+      "knownIssuesStatus": "open",
+      "supersededBy": null,
+      "sources": [
+        {
+          "type": "msrc",
+          "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+        },
+        {
+          "type": "microsoft-support",
+          "url": "https://support.microsoft.com/en-us/servicing/os/windows-server/2026/12/kb5143584-windows-server-2022-security-update",
+          "retrievedAt": "2026-12-10T20:46:28.146449Z"
+        }
+      ],
+      "publicationStatus": "partial",
+      "verification": {
+        "status": "verified",
+        "url": "https://support.microsoft.com/en-us/servicing/os/windows-server/2026/12/kb5143584-windows-server-2022-security-update",
+        "checkedAt": "2026-12-10T20:46:28.146449Z"
       }
     },
     {
@@ -197,24 +299,58 @@
       "resolvedIssuesSummary": "[Impresión] Esta actualización soluciona un problema por el que la impresión podría fallar en documentos que contienen imágenes con un alto o ancho de cero. El problema se ha observado al imprimir documentos de Microsoft Word con la Interfaz de dispositivo gráfico (GDI) de Windows, pero otras aplicaciones también pueden verse afectadas. [SQL Server (problema conocido)] Corregido: esta actualización soluciona un problema por el que las conexiones de servidor vinculado de SQL Server podían permanecer abiertas después de completar las consultas, lo que podía provocar que las conexiones se acumularan y degradaran el rendimiento del servidor con el tiempo.",
       "knownIssuesSummary": "Windows Server Update Services (WSUS) no muestra detalles del error Después de instalar KB5070881 o actualizaciones posteriores, Windows Server Update Services (WSUS) no muestra los detalles del error de sincronización en su informe de errores. Esta funcionalidad se quita temporalmente para abordar la vulnerabilidad de ejecución remota de código, CVE-2025-59287 .",
       "knownIssuesStatus": "open",
-      "supersededBy": null,
+      "supersededBy": "KB5143580",
       "sources": [
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T02:28:44.192163Z"
+          "retrievedAt": "2026-12-10T20:46:17.475324Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5134635-windows-server-2025-security-update",
-          "retrievedAt": "2026-12-10T02:28:48.556474Z"
+          "retrievedAt": "2026-12-10T20:46:22.409751Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5134635-windows-server-2025-security-update",
-        "checkedAt": "2026-12-10T02:28:48.556474Z"
+        "checkedAt": "2026-12-10T20:46:22.409751Z"
+      }
+    },
+    {
+      "kb": "KB5143580",
+      "os": {
+        "family": "Windows Server",
+        "version": "2025",
+        "channel": null,
+        "displayName": "Windows Server 2025"
+      },
+      "updateType": "oob",
+      "releaseDate": "2026-12-10",
+      "changesSummary": "[Internet Information Services (IIS)] Security: This out-of-band update addresses CVE-2026-105519 , a vulnerability in IIS that could allow an unauthenticated attacker to bypass certain application access restrictions. Note: This update is separate from the cumulative update for .NET Framework released on December 8, 2026, which addresses CVE-2026-142748 . Install the latest applicable Windows and .NET Framework security updates for your configuration to ensure both vulnerabilities are addressed. To learn more about this vulnerability and recommended actions, see CVE-2026-105519 customer guidance .",
+      "resolvedIssuesSummary": "No disponible: Microsoft Support no documentó correcciones verificables en una sección compatible.",
+      "knownIssuesSummary": "Windows Server Update Services (WSUS) does not display error details After installing KB5070881 or later updates, Windows Server Update Services (WSUS) does not display synchronization error details within its error reporting. This functionality is temporarily removed to address the Remote Code Execution Vulnerability, CVE-2025-59287 .",
+      "knownIssuesStatus": "open",
+      "supersededBy": null,
+      "sources": [
+        {
+          "type": "msrc",
+          "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+        },
+        {
+          "type": "microsoft-support",
+          "url": "https://support.microsoft.com/en-us/servicing/os/windows-server/2026/12/kb5143580-windows-server-2025-security-update",
+          "retrievedAt": "2026-12-10T20:46:26.337475Z"
+        }
+      ],
+      "publicationStatus": "partial",
+      "verification": {
+        "status": "verified",
+        "url": "https://support.microsoft.com/en-us/servicing/os/windows-server/2026/12/kb5143580-windows-server-2025-security-update",
+        "checkedAt": "2026-12-10T20:46:26.337475Z"
       }
     },
     {
@@ -229,26 +365,60 @@
       "releaseDate": "2026-12-08",
       "changesSummary": "[Windows PowerShell] Esta actualización mejora la seguridad de los puntos de conexión remotos restringidos de Windows PowerShell, incluidos los puntos de conexión de Administración justa suficiente (JEA) y los restringidos por App Control for Business (WDAC). Como resultado, algunas secuencias de comandos que reutilizan la misma sesión remota podrían producir el error \"No se admite la creación de canalizaciones anidadas\". Para evitar este problema, recopile la salida del primer comando antes de ejecutar el siguiente comando o use una sesión independiente. Los puntos de conexión FullLanguage y el comportamiento de depuración remota existente no cambian. Para obtener más información, consulte Solicitudes de canalización anidada en puntos de conexión remotos restringidos de Windows PowerShell .",
       "resolvedIssuesSummary": "[Arranque seguro] Esta actualización incluye datos adicionales de segmentación de dispositivos de alta confianza, lo que aumenta la cobertura de los dispositivos elegibles para recibir automáticamente nuevos certificados de arranque seguro . La implementación de certificados a través de actualizaciones de Windows continuará en los PC compatibles y dispositivos empresariales no administrados en los próximos meses. Corregido: Esta actualización soluciona un problema por el que los dispositivos con información del fabricante incompleta podrían no identificarse correctamente para las actualizaciones de arranque seguro. [Tecla Copilot] Esta actualización corrige un problema por el que la clave de Copilot para los nuevos usuarios podría abrir Configuración en lugar de Microsoft 365 Copilot. La clave abre ahora Microsoft 365 Copilot según lo esperado. [Configuración (problema conocido)] Corregido : Esta actualización soluciona un problema por el que algunos dispositivos con PxHlpa64.sys versión del controlador 3.1.16 o anterior podrían no iniciarse cuando la seguridad basada en virtualización (VBS) está habilitada. Los dispositivos afectados podrían reiniciarse repetidamente, dejar de responder con el logotipo de Windows o entrar en Reparación automática o en la pantalla de recuperación de Windows. [SQL Server (problema conocido)] Corregido : esta actualización soluciona un problema por el que las conexiones de servidor vinculado de SQL Server podían permanecer abiertas después de completar las consultas, lo que podía provocar que las conexiones se acumularan y degradaran el rendimiento del servidor con el tiempo. [Impresión] Esta actualización soluciona un problema por el que la impresión podría fallar en documentos que contienen imágenes con un alto o ancho de cero. El problema se ha observado al imprimir documentos de Microsoft Word con la Interfaz de dispositivo gráfico (GDI) de Windows, pero otras aplicaciones también pueden verse afectadas.",
-      "knownIssuesSummary": "Los Files sincronizados a través de Autodesk Desktop Connector podrían volverse ilegibles Síntomas Después de instalar esta actualización, algunos dispositivos que usan Autodesk Desktop Connector pueden experimentar problemas al sincronizar archivos actualizados desde la nube. Este problema puede producirse cuando un archivo en la nube existente se actualiza a una nueva versión con un tamaño de archivo mayor. Aunque Autodesk Desktop Connector puede indicar que el archivo se ha sincronizado correctamente, es posible que algunas partes del archivo descargado no se puedan leer. Los usuarios pueden encontrar un error de apertura de archivos o daños en Revit u otras aplicaciones (como \"Los datos del archivo... está dañado\") mientras usa Desktop Connector en un dispositivo Windows actualizado. Como resultado, es posible que los archivos descargados no se abran ni funcionen según lo esperado. Solución alternativa Hay disponible una mitigación para los dispositivos empresariales. Para solicitar esta mitigación, las organizaciones pueden ponerse en contacto con el Soporte técnico de Microsoft para empresas y abrir un caso de soporte a través del Centro de Engage con los siguientes detalles: Producto : Windows SDK para Windows 11 Tipo de problema : Desarrollo de servicios del sistema Subtipo del problema : API de filtro en la nube Solicitud : solución alternativa de KB5138279 interno Pasos siguientes : Microsoft está investigando este problema y proporcionará más información cuando esté disponible.",
+      "knownIssuesSummary": "Los Files sincronizados a través de Autodesk Desktop Connector podrían volverse ilegibles Síntomas Después de instalar esta actualización, algunos dispositivos que usan Autodesk Desktop Connector pueden experimentar problemas al sincronizar archivos actualizados desde la nube. Este problema puede producirse cuando un archivo en la nube existente se actualiza a una nueva versión con un tamaño de archivo mayor. Aunque Autodesk Desktop Connector puede indicar que el archivo se ha sincronizado correctamente, es posible que algunas partes del archivo descargado no se puedan leer. Los usuarios pueden encontrar un error de apertura de archivos o daños en Revit u otras aplicaciones (como \"Los datos del archivo... está dañado\") mientras usa Desktop Connector en un dispositivo Windows actualizado. Como resultado, es posible que los archivos descargados no se abran ni funcionen según lo esperado. Solución alternativa Hay disponible una mitigación para los dispositivos empresariales. Para solicitar esta mitigación, las organizaciones pueden ponerse en contacto con el Soporte técnico de Microsoft para empresas y abrir un caso de soporte a través del Centro de Engage con los siguientes detalles: Producto : Windows SDK para Windows 11 Tipo de problema : Desarrollo de servicios del sistema Subtipo del problema : API de filtro en la nube Solicitud : solución alternativa de KB5138279 interno Pasos siguientes : Microsoft está investigando este problema y proporcionará más información cuando esté disponible. Es posible que se produzca un error en las llamadas manos libres Bluetooth después de instalar las actualizaciones de Windows Síntomas Después de instalar la actualización de seguridad de Windows de diciembre de 2026 KB5135566 , algunos dispositivos Windows pueden experimentar problemas con la funcionalidad Bluetooth Hands-Free Profile (HFP), lo que impide que los usuarios realicen o reciban llamadas a través de aplicaciones que dependen de la conectividad manos libres Bluetooth. Los dispositivos afectados podrían emparejarse y conectarse correctamente a teléfonos Bluetooth, pero es posible que la funcionalidad de llamadas manos libres no esté disponible. En algunos casos, es posible que falten dispositivos de audio manos libres Bluetooth, incluidos los puntos de conexión del altavoz y el micrófono, o que no estén disponibles. Este problema afecta a las aplicaciones que dependen de las llamadas manos libres por Bluetooth, incluido Microsoft Enlace Móvil. Al usar Enlace Móvil con teléfonos Android o iPhone, los usuarios pueden encontrar un mensaje de error similar a \"No se pudo conectar a su dispositivo móvil\" en la pestaña Llamadas o encontrar que el teclado de marcado no está disponible. Se espera que otras funciones de Enlace Móvil, como mensajería y notificaciones, funcionen con normalidad. Otras aplicaciones Bluetooth que dependen de las llamadas manos libres también pueden verse afectadas. Solución alternativa Hay disponible una mitigación temporal para los administradores de TI. Para aplicar esta mitigación en su organización, póngase en contacto con el Soporte técnico de Microsoft para empresas . Pasos siguientes Microsoft está trabajando en una solución para este problema, que está prevista para una futura actualización de Windows. La información se compartirá tan pronto como esté disponible. Además, el Enlace Móvil de Microsoft se actualiza para restaurar esta funcionalidad. La actualización necesaria debería estar disponible a corto plazo.",
       "knownIssuesStatus": "open",
-      "supersededBy": null,
+      "supersededBy": "KB5143579",
       "sources": [
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T02:28:44.192163Z"
+          "retrievedAt": "2026-12-10T20:46:17.475324Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update",
-          "retrievedAt": "2026-12-10T02:28:49.778023Z"
+          "retrievedAt": "2026-12-10T20:46:24.367601Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update",
-        "checkedAt": "2026-12-10T02:28:49.778023Z"
+        "checkedAt": "2026-12-10T20:46:24.367601Z"
+      }
+    },
+    {
+      "kb": "KB5143579",
+      "os": {
+        "family": "Windows 11",
+        "version": "24H2/25H2/26H2",
+        "channel": null,
+        "displayName": "Windows 11 24H2/25H2/26H2"
+      },
+      "updateType": "oob",
+      "releaseDate": "2026-12-10",
+      "changesSummary": "[Internet Information Services (IIS)] Security: This out-of-band update addresses CVE-2026-105519 , a vulnerability in IIS that could allow an unauthenticated attacker to bypass certain application access restrictions. Note: This update is separate from the cumulative update for .NET Framework released on December 8, 2026, which addresses CVE-2026-142748 . Install the latest applicable Windows and .NET Framework security updates for your configuration to ensure both vulnerabilities are addressed. To learn more about this vulnerability and recommended actions, see CVE-2026-105519 customer guidance .",
+      "resolvedIssuesSummary": "No disponible: Microsoft Support no documentó correcciones verificables en una sección compatible.",
+      "knownIssuesSummary": "Files synced through Autodesk Desktop Connector might become unreadable Symptoms After installing this update, some devices using Autodesk Desktop Connector might experience issues when synchronizing updated files from the cloud. This issue can occur when an existing cloud file is updated to a new version with a larger file size. Although Autodesk Desktop Connector might indicate that the file has synchronized successfully, portions of the downloaded file might be unreadable. Users might encounter a file-opening or corruption error in Revit or other applications (such as \"Data in File... is corrupt\") while using Desktop Connector on an updated Windows device. As a result, downloaded files might not open or function as expected. Workaround A mitigation is available for enterprise devices. To request this mitigation, organizations can contact Microsoft Support for business and open a support case through Engage Center using the following details: Product : Windows SDK for Windows 11 Problem type : System Services Development Problem subtype : Cloud Filter API Request : Workaround from internal KB5138279 Next Steps : Microsoft is investigating this issue and will provide more information when it becomes available.",
+      "knownIssuesStatus": "open",
+      "supersededBy": null,
+      "sources": [
+        {
+          "type": "msrc",
+          "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+        },
+        {
+          "type": "microsoft-support",
+          "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update",
+          "retrievedAt": "2026-12-10T20:46:25.880635Z"
+        }
+      ],
+      "publicationStatus": "partial",
+      "verification": {
+        "status": "verified",
+        "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update",
+        "checkedAt": "2026-12-10T20:46:25.880635Z"
       }
     },
     {
@@ -265,24 +435,58 @@
       "resolvedIssuesSummary": "[SQL Server (problema conocido)] Corregido : esta actualización soluciona un problema por el que las conexiones de servidor vinculado de SQL Server podían permanecer abiertas después de completar las consultas, lo que podía provocar que las conexiones se acumularan y degradaran el rendimiento del servidor con el tiempo. [Impresión] Esta actualización soluciona un problema por el que la impresión podría fallar en documentos que contienen imágenes con un alto o ancho de cero. El problema se ha observado al imprimir documentos de Microsoft Word con la Interfaz de dispositivo gráfico (GDI) de Windows, pero otras aplicaciones también pueden verse afectadas.",
       "knownIssuesSummary": "Microsoft no está al tanto de ningún problema con respecto a esta actualización.",
       "knownIssuesStatus": "none",
-      "supersededBy": null,
+      "supersededBy": "KB5143578",
       "sources": [
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T02:28:44.192163Z"
+          "retrievedAt": "2026-12-10T20:46:17.475324Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5135564-windows-11-26h1-security-update",
-          "retrievedAt": "2026-12-10T02:28:49.455467Z"
+          "retrievedAt": "2026-12-10T20:46:23.325596Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5135564-windows-11-26h1-security-update",
-        "checkedAt": "2026-12-10T02:28:49.455467Z"
+        "checkedAt": "2026-12-10T20:46:23.325596Z"
+      }
+    },
+    {
+      "kb": "KB5143578",
+      "os": {
+        "family": "Windows 11",
+        "version": "26H1",
+        "channel": null,
+        "displayName": "Windows 11 26H1"
+      },
+      "updateType": "oob",
+      "releaseDate": "2026-12-10",
+      "changesSummary": "[Internet Information Services (IIS)] Security: This out-of-band update addresses CVE-2026-105519 , a vulnerability in IIS that could allow an unauthenticated attacker to bypass certain application access restrictions. Note: This update is separate from the cumulative update for .NET Framework released on December 8, 2026, which addresses CVE-2026-142748 . Install the latest applicable Windows and .NET Framework security updates for your configuration to ensure both vulnerabilities are addressed. To learn more about this vulnerability and recommended actions, see CVE-2026-105519 customer guidance .",
+      "resolvedIssuesSummary": "No disponible: Microsoft Support no documentó correcciones verificables en una sección compatible.",
+      "knownIssuesSummary": "Microsoft is not currently aware of any issues with this update.",
+      "knownIssuesStatus": "none",
+      "supersededBy": null,
+      "sources": [
+        {
+          "type": "msrc",
+          "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+        },
+        {
+          "type": "microsoft-support",
+          "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143578-windows-11-26h1-security-update",
+          "retrievedAt": "2026-12-10T20:46:25.427686Z"
+        }
+      ],
+      "publicationStatus": "partial",
+      "verification": {
+        "status": "verified",
+        "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143578-windows-11-26h1-security-update",
+        "checkedAt": "2026-12-10T20:46:25.427686Z"
       }
     }
   ]
