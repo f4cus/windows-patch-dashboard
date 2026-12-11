@@ -2,7 +2,7 @@
   "schemaVersion": "1.1.0",
   "reportMonth": "2026-12",
   "patchTuesdayDate": "2026-12-08",
-  "generatedAt": "2026-12-10T20:46:28.685789Z",
+  "generatedAt": "2026-12-11T09:35:34.982110Z",
   "status": "partial",
   "updates": [
     {
@@ -24,7 +24,7 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+          "retrievedAt": "2026-12-11T09:35:29.370966Z"
         },
         {
           "type": "lifecycle",
@@ -62,7 +62,7 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+          "retrievedAt": "2026-12-11T09:35:29.370966Z"
         },
         {
           "type": "lifecycle",
@@ -100,19 +100,19 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+          "retrievedAt": "2026-12-11T09:35:29.370966Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5134786-windows-10-1607-security-update",
-          "retrievedAt": "2026-12-10T20:46:23.047533Z"
+          "retrievedAt": "2026-12-11T09:35:32.859874Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5134786-windows-10-1607-security-update",
-        "checkedAt": "2026-12-10T20:46:23.047533Z"
+        "checkedAt": "2026-12-11T09:35:32.859874Z"
       }
     },
     {
@@ -127,26 +127,26 @@
       "releaseDate": "2026-12-10",
       "changesSummary": "No disponible: Microsoft Support no expuso cambios verificables en una sección compatible.",
       "resolvedIssuesSummary": "No disponible: Microsoft Support no documentó correcciones verificables en una sección compatible.",
-      "knownIssuesSummary": "Microsoft is not currently aware of any issues with this update.",
+      "knownIssuesSummary": "Microsoft no está al tanto de ningún problema con respecto a esta actualización.",
       "knownIssuesStatus": "none",
       "supersededBy": null,
       "sources": [
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+          "retrievedAt": "2026-12-11T09:35:29.370966Z"
         },
         {
           "type": "microsoft-support",
-          "url": "https://support.microsoft.com/en-us/servicing/os/windows-10/2026/12/kb5143581-windows-10-1607-security-update",
-          "retrievedAt": "2026-12-10T20:46:27.174897Z"
+          "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5143581-windows-10-1607-security-update",
+          "retrievedAt": "2026-12-11T09:35:34.535451Z"
         }
       ],
       "publicationStatus": "partial",
       "verification": {
         "status": "verified",
-        "url": "https://support.microsoft.com/en-us/servicing/os/windows-10/2026/12/kb5143581-windows-10-1607-security-update",
-        "checkedAt": "2026-12-10T20:46:27.174897Z"
+        "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5143581-windows-10-1607-security-update",
+        "checkedAt": "2026-12-11T09:35:34.535451Z"
       }
     },
     {
@@ -168,19 +168,19 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+          "retrievedAt": "2026-12-11T09:35:29.370966Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5134640-windows-10-1809-security-update",
-          "retrievedAt": "2026-12-10T20:46:22.686865Z"
+          "retrievedAt": "2026-12-11T09:35:32.669914Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5134640-windows-10-1809-security-update",
-        "checkedAt": "2026-12-10T20:46:22.686865Z"
+        "checkedAt": "2026-12-11T09:35:32.669914Z"
       }
     },
     {
@@ -193,28 +193,28 @@
       },
       "updateType": "oob",
       "releaseDate": "2026-12-10",
-      "changesSummary": "[Internet Information Services (IIS)] Security: This out-of-band update addresses CVE-2026-105519 , a vulnerability in IIS that could allow an unauthenticated attacker to bypass certain application access restrictions. Note: This update is separate from the cumulative update for .NET Framework released on December 8, 2026, which addresses CVE-2026-142748 . Install the latest applicable Windows and .NET Framework security updates for your configuration to ensure both vulnerabilities are addressed. To learn more about this vulnerability and recommended actions, see CVE-2026-105519 customer guidance .",
+      "changesSummary": "[Internet Information Services (IIS)] Seguridad: Esta actualización fuera de banda soluciona CVE-2026-105519 , una vulnerabilidad de IIS que podría permitir a un atacante no autenticado eludir determinadas restricciones de acceso a las aplicaciones. Nota: Esta actualización es independiente de la actualización acumulativa de .NET Framework publicada el 8 de diciembre de 2026, que aborda CVE-2026-142748 . Instale las actualizaciones de seguridad de .NET Framework y Windows más recientes aplicables para su configuración a fin de garantizar que se abordan ambas vulnerabilidades. Para obtener más información sobre esta vulnerabilidad y las acciones recomendadas, consulte la guía para clientes CVE-2026-105519 .",
       "resolvedIssuesSummary": "No disponible: Microsoft Support no documentó correcciones verificables en una sección compatible.",
-      "knownIssuesSummary": "Microsoft is not currently aware of any issues with this update.",
+      "knownIssuesSummary": "Microsoft no está al tanto de ningún problema con respecto a esta actualización.",
       "knownIssuesStatus": "none",
       "supersededBy": null,
       "sources": [
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+          "retrievedAt": "2026-12-11T09:35:29.370966Z"
         },
         {
           "type": "microsoft-support",
-          "url": "https://support.microsoft.com/en-us/servicing/os/windows-10/2026/12/kb5143582-windows-10-1809-security-update",
-          "retrievedAt": "2026-12-10T20:46:27.855325Z"
+          "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5143582-windows-10-1809-security-update",
+          "retrievedAt": "2026-12-11T09:35:34.744761Z"
         }
       ],
       "publicationStatus": "partial",
       "verification": {
         "status": "verified",
-        "url": "https://support.microsoft.com/en-us/servicing/os/windows-10/2026/12/kb5143582-windows-10-1809-security-update",
-        "checkedAt": "2026-12-10T20:46:27.855325Z"
+        "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5143582-windows-10-1809-security-update",
+        "checkedAt": "2026-12-11T09:35:34.744761Z"
       }
     },
     {
@@ -236,19 +236,19 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+          "retrievedAt": "2026-12-11T09:35:29.370966Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5133464-windows-server-2022-security-update",
-          "retrievedAt": "2026-12-10T20:46:21.656722Z"
+          "retrievedAt": "2026-12-11T09:35:32.319298Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5133464-windows-server-2022-security-update",
-        "checkedAt": "2026-12-10T20:46:21.656722Z"
+        "checkedAt": "2026-12-11T09:35:32.319298Z"
       }
     },
     {
@@ -261,28 +261,28 @@
       },
       "updateType": "oob",
       "releaseDate": "2026-12-10",
-      "changesSummary": "[Internet Information Services (IIS)] Security: This out-of-band update addresses CVE-2026-105519 , a vulnerability in IIS that could allow an unauthenticated attacker to bypass certain application access restrictions. Note: This update is separate from the cumulative update for .NET Framework released on December 8, 2026, which addresses CVE-2026-142748 . Install the latest applicable Windows and .NET Framework security updates for your configuration to ensure both vulnerabilities are addressed. To learn more about this vulnerability and recommended actions, see CVE-2026-105519 customer guidance .",
+      "changesSummary": "[Internet Information Services (IIS)] Seguridad: Esta actualización fuera de banda soluciona CVE-2026-105519 , una vulnerabilidad de IIS que podría permitir a un atacante no autenticado eludir determinadas restricciones de acceso a las aplicaciones. Nota: Esta actualización es independiente de la actualización acumulativa de .NET Framework publicada el 8 de diciembre de 2026, que aborda CVE-2026-142748 . Instale las actualizaciones de seguridad de .NET Framework y Windows más recientes aplicables para su configuración a fin de garantizar que se abordan ambas vulnerabilidades. Para obtener más información sobre esta vulnerabilidad y las acciones recomendadas, consulte la guía para clientes CVE-2026-105519 .",
       "resolvedIssuesSummary": "No disponible: Microsoft Support no documentó correcciones verificables en una sección compatible.",
-      "knownIssuesSummary": "Windows Server Update Services (WSUS) does not display error details After installing KB5070884 or later updates, Windows Server Update Services (WSUS) does not display synchronization error details within its error reporting. This functionality is temporarily removed to address the Remote Code Execution Vulnerability, CVE-2025-59287 .",
+      "knownIssuesSummary": "Windows Server Update Services (WSUS) no muestra detalles del error Después de instalar KB5070884 o actualizaciones posteriores, Windows Server Update Services (WSUS) no muestra los detalles del error de sincronización en su informe de errores. Esta funcionalidad se quita temporalmente para abordar la vulnerabilidad de ejecución remota de código, CVE-2025-59287 .",
       "knownIssuesStatus": "open",
       "supersededBy": null,
       "sources": [
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+          "retrievedAt": "2026-12-11T09:35:29.370966Z"
         },
         {
           "type": "microsoft-support",
-          "url": "https://support.microsoft.com/en-us/servicing/os/windows-server/2026/12/kb5143584-windows-server-2022-security-update",
-          "retrievedAt": "2026-12-10T20:46:28.146449Z"
+          "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5143584-windows-server-2022-security-update",
+          "retrievedAt": "2026-12-11T09:35:34.964454Z"
         }
       ],
       "publicationStatus": "partial",
       "verification": {
         "status": "verified",
-        "url": "https://support.microsoft.com/en-us/servicing/os/windows-server/2026/12/kb5143584-windows-server-2022-security-update",
-        "checkedAt": "2026-12-10T20:46:28.146449Z"
+        "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5143584-windows-server-2022-security-update",
+        "checkedAt": "2026-12-11T09:35:34.964454Z"
       }
     },
     {
@@ -304,19 +304,19 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+          "retrievedAt": "2026-12-11T09:35:29.370966Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5134635-windows-server-2025-security-update",
-          "retrievedAt": "2026-12-10T20:46:22.409751Z"
+          "retrievedAt": "2026-12-11T09:35:32.460595Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5134635-windows-server-2025-security-update",
-        "checkedAt": "2026-12-10T20:46:22.409751Z"
+        "checkedAt": "2026-12-11T09:35:32.460595Z"
       }
     },
     {
@@ -329,28 +329,28 @@
       },
       "updateType": "oob",
       "releaseDate": "2026-12-10",
-      "changesSummary": "[Internet Information Services (IIS)] Security: This out-of-band update addresses CVE-2026-105519 , a vulnerability in IIS that could allow an unauthenticated attacker to bypass certain application access restrictions. Note: This update is separate from the cumulative update for .NET Framework released on December 8, 2026, which addresses CVE-2026-142748 . Install the latest applicable Windows and .NET Framework security updates for your configuration to ensure both vulnerabilities are addressed. To learn more about this vulnerability and recommended actions, see CVE-2026-105519 customer guidance .",
+      "changesSummary": "[Internet Information Services (IIS)] Seguridad: Esta actualización fuera de banda soluciona CVE-2026-105519 , una vulnerabilidad de IIS que podría permitir a un atacante no autenticado eludir determinadas restricciones de acceso a las aplicaciones. Nota: Esta actualización es independiente de la actualización acumulativa de .NET Framework publicada el 8 de diciembre de 2026, que aborda CVE-2026-142748 . Instale las actualizaciones de seguridad de .NET Framework y Windows más recientes aplicables para su configuración a fin de garantizar que se abordan ambas vulnerabilidades. Para obtener más información sobre esta vulnerabilidad y las acciones recomendadas, consulte la guía para clientes CVE-2026-105519 .",
       "resolvedIssuesSummary": "No disponible: Microsoft Support no documentó correcciones verificables en una sección compatible.",
-      "knownIssuesSummary": "Windows Server Update Services (WSUS) does not display error details After installing KB5070881 or later updates, Windows Server Update Services (WSUS) does not display synchronization error details within its error reporting. This functionality is temporarily removed to address the Remote Code Execution Vulnerability, CVE-2025-59287 .",
+      "knownIssuesSummary": "Windows Server Update Services (WSUS) no muestra detalles del error Después de instalar KB5070881 o actualizaciones posteriores, Windows Server Update Services (WSUS) no muestra los detalles del error de sincronización en su informe de errores. Esta funcionalidad se quita temporalmente para abordar la vulnerabilidad de ejecución remota de código, CVE-2025-59287 .",
       "knownIssuesStatus": "open",
       "supersededBy": null,
       "sources": [
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+          "retrievedAt": "2026-12-11T09:35:29.370966Z"
         },
         {
           "type": "microsoft-support",
-          "url": "https://support.microsoft.com/en-us/servicing/os/windows-server/2026/12/kb5143580-windows-server-2025-security-update",
-          "retrievedAt": "2026-12-10T20:46:26.337475Z"
+          "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5143580-windows-server-2025-security-update",
+          "retrievedAt": "2026-12-11T09:35:34.353204Z"
         }
       ],
       "publicationStatus": "partial",
       "verification": {
         "status": "verified",
-        "url": "https://support.microsoft.com/en-us/servicing/os/windows-server/2026/12/kb5143580-windows-server-2025-security-update",
-        "checkedAt": "2026-12-10T20:46:26.337475Z"
+        "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5143580-windows-server-2025-security-update",
+        "checkedAt": "2026-12-11T09:35:34.353204Z"
       }
     },
     {
@@ -372,19 +372,19 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+          "retrievedAt": "2026-12-11T09:35:29.370966Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update",
-          "retrievedAt": "2026-12-10T20:46:24.367601Z"
+          "retrievedAt": "2026-12-11T09:35:33.349529Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update",
-        "checkedAt": "2026-12-10T20:46:24.367601Z"
+        "checkedAt": "2026-12-11T09:35:33.349529Z"
       }
     },
     {
@@ -397,28 +397,28 @@
       },
       "updateType": "oob",
       "releaseDate": "2026-12-10",
-      "changesSummary": "[Internet Information Services (IIS)] Security: This out-of-band update addresses CVE-2026-105519 , a vulnerability in IIS that could allow an unauthenticated attacker to bypass certain application access restrictions. Note: This update is separate from the cumulative update for .NET Framework released on December 8, 2026, which addresses CVE-2026-142748 . Install the latest applicable Windows and .NET Framework security updates for your configuration to ensure both vulnerabilities are addressed. To learn more about this vulnerability and recommended actions, see CVE-2026-105519 customer guidance .",
+      "changesSummary": "[Internet Information Services (IIS)] Seguridad: Esta actualización fuera de banda soluciona CVE-2026-105519 , una vulnerabilidad de IIS que podría permitir a un atacante no autenticado eludir determinadas restricciones de acceso a las aplicaciones. Nota: Esta actualización es independiente de la actualización acumulativa de .NET Framework publicada el 8 de diciembre de 2026, que aborda CVE-2026-142748 . Instale las actualizaciones de seguridad de .NET Framework y Windows más recientes aplicables para su configuración a fin de garantizar que se abordan ambas vulnerabilidades. Para obtener más información sobre esta vulnerabilidad y las acciones recomendadas, consulte la guía para clientes CVE-2026-105519 .",
       "resolvedIssuesSummary": "No disponible: Microsoft Support no documentó correcciones verificables en una sección compatible.",
-      "knownIssuesSummary": "Files synced through Autodesk Desktop Connector might become unreadable Symptoms After installing this update, some devices using Autodesk Desktop Connector might experience issues when synchronizing updated files from the cloud. This issue can occur when an existing cloud file is updated to a new version with a larger file size. Although Autodesk Desktop Connector might indicate that the file has synchronized successfully, portions of the downloaded file might be unreadable. Users might encounter a file-opening or corruption error in Revit or other applications (such as \"Data in File... is corrupt\") while using Desktop Connector on an updated Windows device. As a result, downloaded files might not open or function as expected. Workaround A mitigation is available for enterprise devices. To request this mitigation, organizations can contact Microsoft Support for business and open a support case through Engage Center using the following details: Product : Windows SDK for Windows 11 Problem type : System Services Development Problem subtype : Cloud Filter API Request : Workaround from internal KB5138279 Next Steps : Microsoft is investigating this issue and will provide more information when it becomes available.",
+      "knownIssuesSummary": "Los Files sincronizados a través de Autodesk Desktop Connector podrían volverse ilegibles Síntomas Después de instalar esta actualización, algunos dispositivos que usan Autodesk Desktop Connector pueden experimentar problemas al sincronizar archivos actualizados desde la nube. Este problema puede producirse cuando un archivo en la nube existente se actualiza a una nueva versión con un tamaño de archivo mayor. Aunque Autodesk Desktop Connector puede indicar que el archivo se ha sincronizado correctamente, es posible que algunas partes del archivo descargado no se puedan leer. Los usuarios pueden encontrar un error de apertura de archivos o daños en Revit u otras aplicaciones (como \"Los datos del archivo... está dañado\") mientras usa Desktop Connector en un dispositivo Windows actualizado. Como resultado, es posible que los archivos descargados no se abran ni funcionen según lo esperado. Solución alternativa Hay disponible una mitigación para los dispositivos empresariales. Para solicitar esta mitigación, las organizaciones pueden ponerse en contacto con el Soporte técnico de Microsoft para empresas y abrir un caso de soporte a través del Centro de Engage con los siguientes detalles: Producto : Windows SDK para Windows 11 Tipo de problema : Desarrollo de servicios del sistema Subtipo del problema : API de filtro en la nube Solicitud : solución alternativa de KB5138279 interno Pasos siguientes : Microsoft está investigando este problema y proporcionará más información cuando esté disponible.",
       "knownIssuesStatus": "open",
       "supersededBy": null,
       "sources": [
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+          "retrievedAt": "2026-12-11T09:35:29.370966Z"
         },
         {
           "type": "microsoft-support",
-          "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update",
-          "retrievedAt": "2026-12-10T20:46:25.880635Z"
+          "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update",
+          "retrievedAt": "2026-12-11T09:35:34.126357Z"
         }
       ],
       "publicationStatus": "partial",
       "verification": {
         "status": "verified",
-        "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update",
-        "checkedAt": "2026-12-10T20:46:25.880635Z"
+        "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update",
+        "checkedAt": "2026-12-11T09:35:34.126357Z"
       }
     },
     {
@@ -440,19 +440,19 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+          "retrievedAt": "2026-12-11T09:35:29.370966Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5135564-windows-11-26h1-security-update",
-          "retrievedAt": "2026-12-10T20:46:23.325596Z"
+          "retrievedAt": "2026-12-11T09:35:33.130057Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5135564-windows-11-26h1-security-update",
-        "checkedAt": "2026-12-10T20:46:23.325596Z"
+        "checkedAt": "2026-12-11T09:35:33.130057Z"
       }
     },
     {
@@ -465,28 +465,28 @@
       },
       "updateType": "oob",
       "releaseDate": "2026-12-10",
-      "changesSummary": "[Internet Information Services (IIS)] Security: This out-of-band update addresses CVE-2026-105519 , a vulnerability in IIS that could allow an unauthenticated attacker to bypass certain application access restrictions. Note: This update is separate from the cumulative update for .NET Framework released on December 8, 2026, which addresses CVE-2026-142748 . Install the latest applicable Windows and .NET Framework security updates for your configuration to ensure both vulnerabilities are addressed. To learn more about this vulnerability and recommended actions, see CVE-2026-105519 customer guidance .",
+      "changesSummary": "[Internet Information Services (IIS)] Seguridad: Esta actualización fuera de banda soluciona CVE-2026-105519 , una vulnerabilidad de IIS que podría permitir a un atacante no autenticado eludir determinadas restricciones de acceso a las aplicaciones. Nota: Esta actualización es independiente de la actualización acumulativa de .NET Framework publicada el 8 de diciembre de 2026, que aborda CVE-2026-142748 . Instale las actualizaciones de seguridad de .NET Framework y Windows más recientes aplicables para su configuración a fin de garantizar que se abordan ambas vulnerabilidades. Para obtener más información sobre esta vulnerabilidad y las acciones recomendadas, consulte la guía para clientes CVE-2026-105519 .",
       "resolvedIssuesSummary": "No disponible: Microsoft Support no documentó correcciones verificables en una sección compatible.",
-      "knownIssuesSummary": "Microsoft is not currently aware of any issues with this update.",
+      "knownIssuesSummary": "Microsoft no está al tanto de ningún problema con respecto a esta actualización.",
       "knownIssuesStatus": "none",
       "supersededBy": null,
       "sources": [
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-10T20:46:17.475324Z"
+          "retrievedAt": "2026-12-11T09:35:29.370966Z"
         },
         {
           "type": "microsoft-support",
-          "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143578-windows-11-26h1-security-update",
-          "retrievedAt": "2026-12-10T20:46:25.427686Z"
+          "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5143578-windows-11-26h1-security-update",
+          "retrievedAt": "2026-12-11T09:35:33.961141Z"
         }
       ],
       "publicationStatus": "partial",
       "verification": {
         "status": "verified",
-        "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143578-windows-11-26h1-security-update",
-        "checkedAt": "2026-12-10T20:46:25.427686Z"
+        "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5143578-windows-11-26h1-security-update",
+        "checkedAt": "2026-12-11T09:35:33.961141Z"
       }
     }
   ]
