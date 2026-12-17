@@ -2,7 +2,7 @@
   "schemaVersion": "1.1.0",
   "reportMonth": "2026-12",
   "patchTuesdayDate": "2026-12-08",
-  "generatedAt": "2026-12-16T23:43:41.308978Z",
+  "generatedAt": "2026-12-17T21:44:16.817763Z",
   "status": "partial",
   "updates": [
     {
@@ -24,7 +24,7 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-16T23:43:36.024677Z"
+          "retrievedAt": "2026-12-17T21:44:11.023733Z"
         },
         {
           "type": "lifecycle",
@@ -62,7 +62,7 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-16T23:43:36.024677Z"
+          "retrievedAt": "2026-12-17T21:44:11.023733Z"
         },
         {
           "type": "lifecycle",
@@ -100,19 +100,19 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-16T23:43:36.024677Z"
+          "retrievedAt": "2026-12-17T21:44:11.023733Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5134786-windows-10-1607-security-update",
-          "retrievedAt": "2026-12-16T23:43:39.592308Z"
+          "retrievedAt": "2026-12-17T21:44:14.934155Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5134786-windows-10-1607-security-update",
-        "checkedAt": "2026-12-16T23:43:39.592308Z"
+        "checkedAt": "2026-12-17T21:44:14.934155Z"
       }
     },
     {
@@ -134,19 +134,19 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-16T23:43:36.024677Z"
+          "retrievedAt": "2026-12-17T21:44:11.023733Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5143581-windows-10-1607-security-update",
-          "retrievedAt": "2026-12-16T23:43:40.941174Z"
+          "retrievedAt": "2026-12-17T21:44:16.370198Z"
         }
       ],
       "publicationStatus": "partial",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5143581-windows-10-1607-security-update",
-        "checkedAt": "2026-12-16T23:43:40.941174Z"
+        "checkedAt": "2026-12-17T21:44:16.370198Z"
       }
     },
     {
@@ -168,19 +168,19 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-16T23:43:36.024677Z"
+          "retrievedAt": "2026-12-17T21:44:11.023733Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5134640-windows-10-1809-security-update",
-          "retrievedAt": "2026-12-16T23:43:39.412106Z"
+          "retrievedAt": "2026-12-17T21:44:14.718973Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5134640-windows-10-1809-security-update",
-        "checkedAt": "2026-12-16T23:43:39.412106Z"
+        "checkedAt": "2026-12-17T21:44:14.718973Z"
       }
     },
     {
@@ -202,19 +202,19 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-16T23:43:36.024677Z"
+          "retrievedAt": "2026-12-17T21:44:11.023733Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5143582-windows-10-1809-security-update",
-          "retrievedAt": "2026-12-16T23:43:41.144679Z"
+          "retrievedAt": "2026-12-17T21:44:16.637077Z"
         }
       ],
       "publicationStatus": "partial",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-10/2026/12/kb5143582-windows-10-1809-security-update",
-        "checkedAt": "2026-12-16T23:43:41.144679Z"
+        "checkedAt": "2026-12-17T21:44:16.637077Z"
       }
     },
     {
@@ -236,19 +236,19 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-16T23:43:36.024677Z"
+          "retrievedAt": "2026-12-17T21:44:11.023733Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5133464-windows-server-2022-security-update",
-          "retrievedAt": "2026-12-16T23:43:39.009700Z"
+          "retrievedAt": "2026-12-17T21:44:14.290901Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5133464-windows-server-2022-security-update",
-        "checkedAt": "2026-12-16T23:43:39.009700Z"
+        "checkedAt": "2026-12-17T21:44:14.290901Z"
       }
     },
     {
@@ -270,19 +270,19 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-16T23:43:36.024677Z"
+          "retrievedAt": "2026-12-17T21:44:11.023733Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5143584-windows-server-2022-security-update",
-          "retrievedAt": "2026-12-16T23:43:41.290375Z"
+          "retrievedAt": "2026-12-17T21:44:16.804643Z"
         }
       ],
       "publicationStatus": "partial",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5143584-windows-server-2022-security-update",
-        "checkedAt": "2026-12-16T23:43:41.290375Z"
+        "checkedAt": "2026-12-17T21:44:16.804643Z"
       }
     },
     {
@@ -304,19 +304,19 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-16T23:43:36.024677Z"
+          "retrievedAt": "2026-12-17T21:44:11.023733Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5134635-windows-server-2025-security-update",
-          "retrievedAt": "2026-12-16T23:43:39.227565Z"
+          "retrievedAt": "2026-12-17T21:44:14.476345Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5134635-windows-server-2025-security-update",
-        "checkedAt": "2026-12-16T23:43:39.227565Z"
+        "checkedAt": "2026-12-17T21:44:14.476345Z"
       }
     },
     {
@@ -338,19 +338,19 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-16T23:43:36.024677Z"
+          "retrievedAt": "2026-12-17T21:44:11.023733Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5143580-windows-server-2025-security-update",
-          "retrievedAt": "2026-12-16T23:43:40.653780Z"
+          "retrievedAt": "2026-12-17T21:44:16.227022Z"
         }
       ],
       "publicationStatus": "partial",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-server/2026/12/kb5143580-windows-server-2025-security-update",
-        "checkedAt": "2026-12-16T23:43:40.653780Z"
+        "checkedAt": "2026-12-17T21:44:16.227022Z"
       }
     },
     {
@@ -363,28 +363,28 @@
       },
       "updateType": "security",
       "releaseDate": "2026-12-08",
-      "changesSummary": "[Windows PowerShell] Esta actualización mejora la seguridad de los puntos de conexión remotos restringidos de Windows PowerShell, incluidos los puntos de conexión de Administración justa suficiente (JEA) y los puntos de conexión restringidos por el Control de aplicaciones para empresas (WDAC). Como resultado, algunas secuencias de comandos que reutilizan la misma sesión remota podrían producir el error \"No se admite la creación de canalizaciones anidadas\". Para evitar este problema, recopile la salida del primer comando antes de ejecutar el siguiente comando o use una sesión independiente. Los puntos de conexión FullLanguage y el comportamiento de depuración remota existente no cambian. Para obtener más información, consulte Solicitudes de canalización anidada en puntos de conexión remoto restringidos de Windows PowerShell .",
-      "resolvedIssuesSummary": "[Arranque seguro] Esta actualización incluye datos adicionales de segmentación de dispositivos de alta confianza, lo que aumenta la cobertura de los dispositivos elegibles para recibir automáticamente nuevos certificados de arranque seguro . La implementación de certificados a través de actualizaciones de Windows continuará en los PC compatibles y dispositivos empresariales no administrados en los próximos meses. Corregido: Esta actualización soluciona un problema por el que los dispositivos con información del fabricante incompleta podrían no identificarse correctamente para las actualizaciones de arranque seguro. [Tecla Copilot] Esta actualización corrige un problema por el que la clave de Copilot para los nuevos usuarios podría abrir Configuración en lugar de Microsoft 365 Copilot. La clave ahora abre Microsoft 365 Copilot según lo esperado. [Configuración (problema conocido)] Corregido : Esta actualización soluciona un problema por el que algunos dispositivos con PxHlpa64.sys versión del controlador 3.1.16 o anterior podrían no iniciarse cuando la seguridad basada en virtualización (VBS) está habilitada. Los dispositivos afectados podrían reiniciarse repetidamente, dejar de responder con el logotipo de Windows o entrar en Reparación automática o en la pantalla de recuperación de Windows. [SQL Server (problema conocido)] Corregido : Esta actualización soluciona un problema por el que las conexiones de servidor vinculado de SQL Server podían permanecer abiertas después de completar las consultas, lo que podía hacer que las conexiones se acumularan y degradaran el rendimiento del servidor con el tiempo. [Impresión] Esta actualización soluciona un problema por el que la impresión podría fallar en documentos que contienen imágenes con un alto o ancho de cero. El problema se ha observado al imprimir documentos de Microsoft Word con la Interfaz de dispositivo gráfico (GDI) de Windows, pero otras aplicaciones también pueden verse afectadas.",
-      "knownIssuesSummary": "Es posible que se produzca un error en las llamadas manos libres Bluetooth después de instalar las actualizaciones de Windows Síntomas Después de instalar la actualización de seguridad de Windows de diciembre de 2026, algunos dispositivos Windows pueden experimentar problemas con la funcionalidad Bluetooth Hands-Free Profile (HFP), lo que impide que los usuarios realicen o reciban llamadas a través de aplicaciones que dependen de la conectividad manos libres Bluetooth. Los dispositivos afectados podrían emparejarse y conectarse correctamente a teléfonos Bluetooth, pero es posible que la funcionalidad de llamadas manos libres no esté disponible. Los dispositivos de audio Bluetooth, como altavoces y auriculares, no se ven afectados. Este problema afecta a las aplicaciones que dependen de las llamadas manos libres por Bluetooth, como Enlace Móvil de Microsoft. Al usar Enlace Móvil con teléfonos Android o iPhone, es posible que los usuarios encuentren un mensaje de error similar a \"No se pudo conectar con su dispositivo móvil\" en la pestaña Llamadas o que el teclado de marcado no esté disponible. Se espera que otras características de Enlace Móvil, como mensajería y notificaciones, funcionen con normalidad. Resolución Este problema se resolvió con las actualizaciones de Windows publicadas el 11 de diciembre de 2026 ( KB5143899 ) y posteriores. Le recomendamos que instale la actualización de seguridad más reciente para el dispositivo, ya que contiene mejoras importantes y soluciones de problemas, incluido este. Si instala una actualización publicada el 11 de diciembre de 2026 o posteriores, no es necesario usar una solución alternativa para este problema. Si usa una actualización publicada antes de esta fecha y tiene este problema, hay disponible una mitigación temporal para los administradores de TI. Para aplicar esta mitigación en su organización, póngase en contacto con el soporte técnico de Microsoft para empresas Los archivos sincronizados a través de Autodesk Desktop Connector podrían volverse ilegibles Síntomas Después de instalar esta actualización, algunos dispositivos que usan Autodesk Desktop Connector pueden experimentar problemas al sincronizar archivos actualizados desde la nube. Este problema puede producirse cuando un archivo en la nube existente se actualiza a una nueva versión con un tamaño de archivo mayor. Aunque Autodesk Desktop Connector puede indicar que el archivo se ha sincronizado correctamente, es posible que algunas partes del archivo descargado no se puedan leer. Los usuarios pueden encontrar un error de apertura de archivos o daños en Revit u otras aplicaciones (como \"Los datos del archivo... está dañado\") mientras usa Desktop Connector en un dispositivo Windows actualizado. Como resultado, es posible que los archivos descargados no se abran ni funcionen según lo esperado. Solución alternativa Hay disponible una mitigación para los dispositivos empresariales. Para solicitar esta mitigación, las organizaciones pueden ponerse en contacto con el soporte técnico de Microsoft para empresas y abrir un caso de soporte a través del Centro de interacción con los siguientes detalles: Producto : Windows SDK para Windows 11 Tipo de problema : Desarrollo de servicios del sistema Subtipo del problema : API de filtro en la nube Solicitud : solución alternativa de KB5138279 interno Pasos siguientes : Microsoft está investigando este problema y proporcionará más información cuando esté disponible. Es posible que algunos dispositivos no puedan instalar esta actualización con el error 0x800f081f Síntomas Algunos dispositivos no pueden instalar esta actualización y muestran errores 0x800f081f . Es posible que esta actualización se descargue correctamente, pero se produce un error en la instalación, en ocasiones después de alcanzar el 99 %. Este problema puede producirse en dispositivos después de que se haya instalado una actualización de Windows publicada el 28 de octubre de 2026 (como KB5127936 ). Resolución Se está investigando este problema y proporcionaremos una actualización cuando haya más información disponible. Uso elevado de la CPU e inicio de sesión lento en algunos dispositivos con la actualización de noviembre de 2026 Síntomas Después de instalar la actualización de seguridad de Windows de noviembre de 2026 KB5132061 y actualizaciones posteriores, algunos dispositivos Windows 11 pueden experimentar un uso elevado de la CPU, retrasos con el inicio o el inicio de sesión, y aplicaciones o entradas que podrían dejar de responder. Este problema se ha notificado en entornos de infraestructura de escritorio virtual (VDI). En los dispositivos afectados, el Administrador de tareas podría mostrar un uso elevado de la CPU por svchost.exe, mientras que el Visor de eventos podría notificar errores repetidos de KeyPreGenTask (con códigos de error 0x80090010 o 0x80090030). Este problema se ha notificado en dispositivos sin un Módulo de plataforma segura (TPM) o con determinadas configuraciones de TPM virtual (vTPM) de terceros. Windows 11 requiere TPM 2.0. Para obtener más información, consulte los requisitos del sistema de Windows 11 y Habilitar TPM 2.0 en su equipo . Solución alternativa Ejecute Get-Tpm en una ventana de PowerShell con privilegios elevados para comprobar si TPM 2.0 está disponible. Si TpmPresent es False, siga las instrucciones de Habilitar TPM 2.0 en el equipo para habilitar TPM 2.0 en el dispositivo. Si TPM 2.0 no se puede habilitar inmediatamente, los administradores de TI pueden aplicar una mitigación temporal poniéndose en contacto con el soporte técnico de Microsoft para empresas . Pasos siguientes: Se está investigando este problema y proporcionaremos más información cuando esté disponible. Es posible que el Administrador de tareas muestre una velocidad de CPU incorrecta después de la actualización de noviembre de 2026 Síntomas Después de instalar la actualización de vista previa no segura de noviembre de 2026 KB5132057 y actualizaciones posteriores, es posible que algunos dispositivos Windows muestren una velocidad de CPU incorrecta en el Administrador de tareas. Los dispositivos afectados pueden mostrar que la velocidad de la CPU permanece en su frecuencia base o mostrar un valor bajo fijo en lugar de reflejar los cambios normales en la frecuencia del procesador. Otras herramientas de supervisión del sistema pueden seguir informando correctamente de los cambios de frecuencia de CPU. Tenga en cuenta que este problema se debe estrictamente a la lectura y notificación de la velocidad del procesador por parte del Administrador de tareas. No afecta al rendimiento real del dispositivo ni de la CPU. Resolución Pasos siguientes: Microsoft está trabajando en una solución para este problema, que está prevista para una futura actualización de Windows. Se compartirá información adicional tan pronto como esté disponible.",
+      "changesSummary": "[Windows PowerShell] Esta actualización mejora la seguridad de los puntos de conexión remotos restringidos de Windows PowerShell, incluidos los puntos de conexión de Administración justa suficiente (JEA) y los restringidos por App Control for Business (WDAC). Como resultado, algunas secuencias de comandos que reutilizan la misma sesión remota podrían producir el error \"No se admite la creación de canalizaciones anidadas\". Para evitar este problema, recopile la salida del primer comando antes de ejecutar el siguiente comando o use una sesión independiente. Los puntos de conexión FullLanguage y el comportamiento de depuración remota existente no cambian. Para obtener más información, consulte Solicitudes de canalización anidada en puntos de conexión remotos restringidos de Windows PowerShell .",
+      "resolvedIssuesSummary": "[Arranque seguro] Esta actualización incluye datos adicionales de segmentación de dispositivos de alta confianza, lo que aumenta la cobertura de los dispositivos elegibles para recibir automáticamente nuevos certificados de arranque seguro . La implementación de certificados a través de actualizaciones de Windows continuará en los PC compatibles y dispositivos empresariales no administrados en los próximos meses. Corregido: Esta actualización soluciona un problema por el que los dispositivos con información del fabricante incompleta podrían no identificarse correctamente para las actualizaciones de arranque seguro. [Tecla Copilot] Esta actualización corrige un problema por el que la clave de Copilot para los nuevos usuarios podría abrir Configuración en lugar de Microsoft 365 Copilot. La clave abre ahora Microsoft 365 Copilot según lo esperado. [Configuración (problema conocido)] Corregido : Esta actualización soluciona un problema por el que algunos dispositivos con PxHlpa64.sys versión del controlador 3.1.16 o anterior podrían no iniciarse cuando la seguridad basada en virtualización (VBS) está habilitada. Los dispositivos afectados podrían reiniciarse repetidamente, dejar de responder con el logotipo de Windows o entrar en Reparación automática o en la pantalla de recuperación de Windows. [SQL Server (problema conocido)] Corregido : esta actualización soluciona un problema por el que las conexiones de servidor vinculado de SQL Server podían permanecer abiertas después de completar las consultas, lo que podía provocar que las conexiones se acumularan y degradaran el rendimiento del servidor con el tiempo. [Impresión] Esta actualización soluciona un problema por el que la impresión podría fallar en documentos que contienen imágenes con un alto o ancho de cero. El problema se ha observado al imprimir documentos de Microsoft Word con la Interfaz de dispositivo gráfico (GDI) de Windows, pero otras aplicaciones también pueden verse afectadas.",
+      "knownIssuesSummary": "Es posible que se produzca un error en las llamadas manos libres Bluetooth después de instalar las actualizaciones de Windows Síntomas Después de instalar la actualización de seguridad de Windows de diciembre de 2026, algunos dispositivos Windows pueden experimentar problemas con la funcionalidad Bluetooth Hands-Free Profile (HFP), lo que impide que los usuarios realicen o reciban llamadas a través de aplicaciones que dependen de la conectividad manos libres Bluetooth. Los dispositivos afectados podrían emparejarse y conectarse correctamente a teléfonos Bluetooth, pero es posible que la funcionalidad de llamadas manos libres no esté disponible. Los dispositivos de audio Bluetooth, como altavoces y auriculares, no se ven afectados. Este problema afecta a las aplicaciones que dependen de las llamadas manos libres por Bluetooth, incluido Microsoft Enlace Móvil. Al usar Enlace Móvil con teléfonos Android o iPhone, los usuarios pueden encontrar un mensaje de error similar a \"No se pudo conectar a su dispositivo móvil\" en la pestaña Llamadas o encontrar que el teclado de marcado no está disponible. Se espera que otras funciones de Enlace Móvil, como mensajería y notificaciones, funcionen con normalidad. Resolución Este problema se resolvió con las actualizaciones de Windows publicadas el 11 de diciembre de 2026 ( KB5143899 ) y posteriores. Le recomendamos que instale la actualización de seguridad más reciente para el dispositivo, ya que contiene mejoras importantes y soluciones de problemas, incluido este. Si instala una actualización publicada el 11 de diciembre de 2026 o posteriores, no es necesario usar una solución alternativa para este problema. Si usa una actualización publicada antes de esta fecha y tiene este problema, hay disponible una mitigación temporal para los administradores de TI. Para aplicar esta mitigación en su organización, póngase en contacto con el Soporte técnico de Microsoft para empresas Los Files sincronizados a través de Autodesk Desktop Connector podrían volverse ilegibles Síntomas Después de instalar esta actualización, algunos dispositivos que usan Autodesk Desktop Connector pueden experimentar problemas al sincronizar archivos actualizados desde la nube. Este problema puede producirse cuando un archivo en la nube existente se actualiza a una nueva versión con un tamaño de archivo mayor. Aunque Autodesk Desktop Connector puede indicar que el archivo se ha sincronizado correctamente, es posible que algunas partes del archivo descargado no se puedan leer. Los usuarios pueden encontrar un error de apertura de archivos o daños en Revit u otras aplicaciones (como \"Los datos del archivo... está dañado\") mientras usa Desktop Connector en un dispositivo Windows actualizado. Como resultado, es posible que los archivos descargados no se abran ni funcionen según lo esperado. Solución alternativa Hay disponible una mitigación para los dispositivos empresariales. Para solicitar esta mitigación, las organizaciones pueden ponerse en contacto con el Soporte técnico de Microsoft para empresas y abrir un caso de soporte a través del Centro de Engage con los siguientes detalles: Producto : Windows SDK para Windows 11 Tipo de problema : Desarrollo de servicios del sistema Subtipo del problema : API de filtro en la nube Solicitud : solución alternativa de KB5138279 interno Pasos siguientes : Microsoft está investigando este problema y proporcionará más información cuando esté disponible. Es posible que algunos dispositivos no puedan instalar esta actualización con el error 0x800f081f Síntomas Algunos dispositivos no pueden instalar esta actualización y muestran errores 0x800f081f . Es posible que esta actualización se descargue correctamente, pero se produce un error en la instalación, en ocasiones después de alcanzar el 99 %. Este problema puede producirse en dispositivos después de que se haya instalado una actualización de Windows publicada el 28 de octubre de 2026 (como KB5127936 ). Resolución Se está investigando este problema y proporcionaremos una actualización cuando haya más información disponible. Uso elevado de la CPU e inicio de sesión lento en algunos dispositivos con la actualización de noviembre de 2026 Síntomas Después de instalar la actualización de seguridad de Windows de noviembre de 2026 KB5132061 y actualizaciones posteriores, algunos dispositivos Windows 11 pueden experimentar un uso elevado de la CPU, retrasos con el inicio o el inicio de sesión, y aplicaciones o entradas que podrían dejar de responder. Este problema se ha notificado en entornos de infraestructura de escritorio virtual (VDI). En los dispositivos afectados, el Administrador de tareas podría mostrar un uso elevado de la CPU por svchost.exe, mientras que Visor de eventos podría informar de errores repetidos de KeyPreGenTask (con códigos de error 0x80090010 o 0x80090030). Este problema se ha notificado en dispositivos sin un Módulo de plataforma segura (TPM) o con determinadas configuraciones de TPM virtual (vTPM) de terceros. Windows 11 requiere TPM 2.0. Para obtener más información, consulte los requisitos del sistema de Windows 11 y Habilitar TPM 2.0 en su equipo . Solución alternativa Ejecute Get-Tpm en una ventana de PowerShell con privilegios elevados para comprobar si TPM 2.0 está disponible. Si TpmPresent es False, siga las instrucciones de Habilitar TPM 2.0 en el equipo para habilitar TPM 2.0 en el dispositivo. Si TPM 2.0 no se puede habilitar inmediatamente, los administradores de TI pueden aplicar una mitigación temporal poniéndose en contacto con el Soporte técnico de Microsoft para empresas . Pasos siguientes: Se está investigando este problema y proporcionaremos más información cuando esté disponible. Es posible que el Administrador de tareas muestre una velocidad de CPU incorrecta después de la actualización de noviembre de 2026 Síntomas Después de instalar la actualización de vista previa no segura de noviembre de 2026 KB5132057 y actualizaciones posteriores, es posible que algunos dispositivos Windows muestren una velocidad de CPU incorrecta en el Administrador de tareas. Los dispositivos afectados pueden mostrar que la velocidad de la CPU permanece en su frecuencia base o mostrar un valor bajo fijo en lugar de reflejar los cambios normales en la frecuencia del procesador. Otras herramientas de supervisión del sistema pueden seguir informando correctamente de los cambios de frecuencia de CPU. Tenga en cuenta que este problema se debe estrictamente a la lectura y notificación de la velocidad del procesador por parte del Administrador de tareas. No afecta al rendimiento real del dispositivo ni de la CPU. Resolución Pasos siguientes: Microsoft está trabajando en una solución para este problema, que está prevista para una futura actualización de Windows. Se compartirá información adicional tan pronto como esté disponible. Es posible que se produzca un error en la actualización de seguridad de diciembre de 2026 0x800f081f Síntomas Es posible que algunos dispositivos Windows no instalen repetidamente la actualización de seguridad de diciembre de 2026 KB5135566 y actualizaciones posteriores. Los dispositivos afectados pueden descargar correctamente la actualización de diciembre, pero se producen 0x800f081f de error durante la instalación. En algunos casos, la instalación puede progresar hasta el 99 % antes de producirse un error. Estos dispositivos habían instalado previamente correctamente la actualización de la versión preliminar de octubre de 2026 KB5127936 . Solución alternativa Los dispositivos que encuentran este problema ahora inician una reparación automática a través de Windows Update, lo que permite que las actualizaciones se instalen correctamente. Si el dispositivo no se repara automáticamente, puede resolver manualmente el problema mediante la opción Corregir problemas con recuperación de Windows Update para reparar Windows. Esta opción reinstala la versión actual de Windows, reparando los archivos y componentes del sistema y conservando las aplicaciones, los archivos y la configuración. Para ello, selecciona Iniciar > configuración > Recuperación del sistema> . En Corregir problemas con Windows Update , selecciona Reinstalar ahora . Si esta opción no está disponible, consulta Solucionar problemas reinstalando la versión actual de Windows para obtener más información. Pasos siguientes: Microsoft planea resolver el problema que desencadena el error de instalación en una futura actualización de Windows. Se proporcionará más información cuando esté disponible.",
       "knownIssuesStatus": "open",
       "supersededBy": "KB5143579",
       "sources": [
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-16T23:43:36.024677Z"
+          "retrievedAt": "2026-12-17T21:44:11.023733Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update",
-          "retrievedAt": "2026-12-16T23:43:39.974722Z"
+          "retrievedAt": "2026-12-17T21:44:15.304834Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update",
-        "checkedAt": "2026-12-16T23:43:39.974722Z"
+        "checkedAt": "2026-12-17T21:44:15.304834Z"
       }
     },
     {
@@ -399,26 +399,26 @@
       "releaseDate": "2026-12-10",
       "changesSummary": "[Internet Information Services (IIS)] Seguridad: Esta actualización fuera de banda soluciona CVE-2026-105519 , una vulnerabilidad de IIS que podría permitir a un atacante no autenticado eludir determinadas restricciones de acceso a las aplicaciones. Nota: Esta actualización es independiente de la actualización acumulativa de .NET Framework publicada el 8 de diciembre de 2026, que aborda CVE-2026-142748 . Instale las actualizaciones de seguridad de .NET Framework y Windows más recientes aplicables para su configuración a fin de garantizar que se abordan ambas vulnerabilidades. Para obtener más información sobre esta vulnerabilidad y las acciones recomendadas, consulte la guía para clientes CVE-2026-105519 .",
       "resolvedIssuesSummary": "No disponible: Microsoft Support no documentó correcciones verificables en una sección compatible.",
-      "knownIssuesSummary": "Es posible que se produzca un error en las llamadas manos libres Bluetooth después de instalar las actualizaciones de Windows Síntomas Después de instalar la actualización de seguridad de Windows de diciembre de 2026, algunos dispositivos Windows pueden experimentar problemas con la funcionalidad Bluetooth Hands-Free Profile (HFP), lo que impide que los usuarios realicen o reciban llamadas a través de aplicaciones que dependen de la conectividad manos libres Bluetooth. Los dispositivos afectados podrían emparejarse y conectarse correctamente a teléfonos Bluetooth, pero es posible que la funcionalidad de llamadas manos libres no esté disponible. Los dispositivos de audio Bluetooth, como altavoces y auriculares, no se ven afectados. Este problema afecta a las aplicaciones que dependen de las llamadas manos libres por Bluetooth, incluido Microsoft Enlace Móvil. Al usar Enlace Móvil con teléfonos Android o iPhone, los usuarios pueden encontrar un mensaje de error similar a \"No se pudo conectar a su dispositivo móvil\" en la pestaña Llamadas o encontrar que el teclado de marcado no está disponible. Se espera que otras funciones de Enlace Móvil, como mensajería y notificaciones, funcionen con normalidad. Resolución Este problema se resolvió con las actualizaciones de Windows publicadas el 11 de diciembre de 2026 ( KB5143899 ) y posteriores. Le recomendamos que instale la actualización de seguridad más reciente para el dispositivo, ya que contiene mejoras importantes y soluciones de problemas, incluido este. Si instala una actualización publicada el 11 de diciembre de 2026 o posteriores, no es necesario usar una solución alternativa para este problema. Si usa una actualización publicada antes de esta fecha y tiene este problema, hay disponible una mitigación temporal para los administradores de TI. Para aplicar esta mitigación en su organización, póngase en contacto con el Soporte técnico de Microsoft para empresas Los Files sincronizados a través de Autodesk Desktop Connector podrían volverse ilegibles Síntomas Después de instalar esta actualización, algunos dispositivos que usan Autodesk Desktop Connector pueden experimentar problemas al sincronizar archivos actualizados desde la nube. Este problema puede producirse cuando un archivo en la nube existente se actualiza a una nueva versión con un tamaño de archivo mayor. Aunque Autodesk Desktop Connector puede indicar que el archivo se ha sincronizado correctamente, es posible que algunas partes del archivo descargado no se puedan leer. Los usuarios pueden encontrar un error de apertura de archivos o daños en Revit u otras aplicaciones (como \"Los datos del archivo... está dañado\") mientras usa Desktop Connector en un dispositivo Windows actualizado. Como resultado, es posible que los archivos descargados no se abran ni funcionen según lo esperado. Solución alternativa Hay disponible una mitigación para los dispositivos empresariales. Para solicitar esta mitigación, las organizaciones pueden ponerse en contacto con el Soporte técnico de Microsoft para empresas y abrir un caso de soporte a través del Centro de Engage con los siguientes detalles: Producto : Windows SDK para Windows 11 Tipo de problema : Desarrollo de servicios del sistema Subtipo del problema : API de filtro en la nube Solicitud : solución alternativa de KB5138279 interno Pasos siguientes : Microsoft está investigando este problema y proporcionará más información cuando esté disponible. Es posible que algunos dispositivos no puedan instalar esta actualización con el error 0x800f081f Síntomas Algunos dispositivos no pueden instalar esta actualización y muestran errores 0x800f081f . Es posible que esta actualización se descargue correctamente, pero se produce un error en la instalación, en ocasiones después de alcanzar el 99 %. Este problema puede producirse en dispositivos después de que se haya instalado una actualización de Windows publicada el 28 de octubre de 2026 (como KB5127936 ). Resolución Se está investigando este problema y proporcionaremos una actualización cuando haya más información disponible. Uso elevado de la CPU e inicio de sesión lento en algunos dispositivos con la actualización de noviembre de 2026 Síntomas Después de instalar la actualización de seguridad de Windows de noviembre de 2026 KB5132061 y actualizaciones posteriores, algunos dispositivos Windows 11 pueden experimentar un uso elevado de la CPU, retrasos con el inicio o el inicio de sesión, y aplicaciones o entradas que podrían dejar de responder. Este problema se ha notificado en entornos de infraestructura de escritorio virtual (VDI). En los dispositivos afectados, el Administrador de tareas podría mostrar un uso elevado de la CPU por svchost.exe, mientras que Visor de eventos podría informar de errores repetidos de KeyPreGenTask (con códigos de error 0x80090010 o 0x80090030). Este problema se ha notificado en dispositivos sin un Módulo de plataforma segura (TPM) o con determinadas configuraciones de TPM virtual (vTPM) de terceros. Windows 11 requiere TPM 2.0. Para obtener más información, consulte los requisitos del sistema de Windows 11 y Habilitar TPM 2.0 en su equipo . Solución alternativa Ejecute Get-Tpm en una ventana de PowerShell con privilegios elevados para comprobar si TPM 2.0 está disponible. Si TpmPresent es False, siga las instrucciones de Habilitar TPM 2.0 en el equipo para habilitar TPM 2.0 en el dispositivo. Si TPM 2.0 no se puede habilitar inmediatamente, los administradores de TI pueden aplicar una mitigación temporal poniéndose en contacto con el Soporte técnico de Microsoft para empresas . Pasos siguientes: Se está investigando este problema y proporcionaremos más información cuando esté disponible.",
+      "knownIssuesSummary": "Es posible que se produzca un error en las llamadas manos libres Bluetooth después de instalar las actualizaciones de Windows Síntomas Después de instalar la actualización de seguridad de Windows de diciembre de 2026, algunos dispositivos Windows pueden experimentar problemas con la funcionalidad Bluetooth Hands-Free Profile (HFP), lo que impide que los usuarios realicen o reciban llamadas a través de aplicaciones que dependen de la conectividad manos libres Bluetooth. Los dispositivos afectados podrían emparejarse y conectarse correctamente a teléfonos Bluetooth, pero es posible que la funcionalidad de llamadas manos libres no esté disponible. Los dispositivos de audio Bluetooth, como altavoces y auriculares, no se ven afectados. Este problema afecta a las aplicaciones que dependen de las llamadas manos libres por Bluetooth, como Enlace Móvil de Microsoft. Al usar Enlace Móvil con teléfonos Android o iPhone, es posible que los usuarios encuentren un mensaje de error similar a \"No se pudo conectar con su dispositivo móvil\" en la pestaña Llamadas o que el teclado de marcado no esté disponible. Se espera que otras características de Enlace Móvil, como mensajería y notificaciones, funcionen con normalidad. Resolución Este problema se resolvió con las actualizaciones de Windows publicadas el 11 de diciembre de 2026 ( KB5143899 ) y posteriores. Le recomendamos que instale la actualización de seguridad más reciente para el dispositivo, ya que contiene mejoras importantes y soluciones de problemas, incluido este. Si instala una actualización publicada el 11 de diciembre de 2026 o posteriores, no es necesario usar una solución alternativa para este problema. Si usa una actualización publicada antes de esta fecha y tiene este problema, hay disponible una mitigación temporal para los administradores de TI. Para aplicar esta mitigación en su organización, póngase en contacto con el soporte técnico de Microsoft para empresas Los archivos sincronizados a través de Autodesk Desktop Connector podrían volverse ilegibles Síntomas Después de instalar esta actualización, algunos dispositivos que usan Autodesk Desktop Connector pueden experimentar problemas al sincronizar archivos actualizados desde la nube. Este problema puede producirse cuando un archivo en la nube existente se actualiza a una nueva versión con un tamaño de archivo mayor. Aunque Autodesk Desktop Connector puede indicar que el archivo se ha sincronizado correctamente, es posible que algunas partes del archivo descargado no se puedan leer. Los usuarios pueden encontrar un error de apertura de archivos o daños en Revit u otras aplicaciones (como \"Los datos del archivo... está dañado\") mientras usa Desktop Connector en un dispositivo Windows actualizado. Como resultado, es posible que los archivos descargados no se abran ni funcionen según lo esperado. Solución alternativa Hay disponible una mitigación para los dispositivos empresariales. Para solicitar esta mitigación, las organizaciones pueden ponerse en contacto con el soporte técnico de Microsoft para empresas y abrir un caso de soporte a través del Centro de interacción con los siguientes detalles: Producto : Windows SDK para Windows 11 Tipo de problema : Desarrollo de servicios del sistema Subtipo del problema : API de filtro en la nube Solicitud : solución alternativa de KB5138279 interno Pasos siguientes : Microsoft está investigando este problema y proporcionará más información cuando esté disponible. Uso elevado de la CPU e inicio de sesión lento en algunos dispositivos con la actualización de noviembre de 2026 Síntomas Después de instalar la actualización de seguridad de Windows de noviembre de 2026 KB5132061 y actualizaciones posteriores, algunos dispositivos Windows 11 pueden experimentar un uso elevado de la CPU, retrasos con el inicio o el inicio de sesión, y aplicaciones o entradas que podrían dejar de responder. Este problema se ha notificado en entornos de infraestructura de escritorio virtual (VDI). En los dispositivos afectados, el Administrador de tareas podría mostrar un uso elevado de la CPU por svchost.exe, mientras que el Visor de eventos podría notificar errores repetidos de KeyPreGenTask (con códigos de error 0x80090010 o 0x80090030). Este problema se ha notificado en dispositivos sin un Módulo de plataforma segura (TPM) o con determinadas configuraciones de TPM virtual (vTPM) de terceros. Windows 11 requiere TPM 2.0. Para obtener más información, consulte los requisitos del sistema de Windows 11 y Habilitar TPM 2.0 en su equipo . Solución alternativa Ejecute Get-Tpm en una ventana de PowerShell con privilegios elevados para comprobar si TPM 2.0 está disponible. Si TpmPresent es False, siga las instrucciones de Habilitar TPM 2.0 en el equipo para habilitar TPM 2.0 en el dispositivo. Si TPM 2.0 no se puede habilitar inmediatamente, los administradores de TI pueden aplicar una mitigación temporal poniéndose en contacto con el soporte técnico de Microsoft para empresas . Pasos siguientes: Se está investigando este problema y proporcionaremos más información cuando esté disponible. Es posible que se produzca un error en la actualización de seguridad de diciembre de 2026 0x800f081f Síntomas Es posible que algunos dispositivos Windows no instalen repetidamente la actualización de seguridad de diciembre de 2026 KB5135566 y actualizaciones posteriores. Los dispositivos afectados pueden descargar correctamente la actualización de diciembre, pero se producen 0x800f081f de error durante la instalación. En algunos casos, la instalación puede progresar hasta el 99 % antes de producirse un error. Estos dispositivos habían instalado previamente correctamente la actualización de la versión preliminar de octubre de 2026 KB5127936 . Solución alternativa Los dispositivos que encuentran este problema ahora inician una reparación automática a través de Windows Update, lo que permite que las actualizaciones se instalen correctamente. Si el dispositivo no se repara automáticamente, puede resolver manualmente el problema mediante la opción Corregir problemas con la recuperación de Windows Update para reparar Windows. Esta opción reinstala la versión actual de Windows, reparando los archivos y componentes del sistema y conservando las aplicaciones, los archivos y la configuración. Para ello, selecciona Iniciar > configuración > Recuperación del sistema> . En Corregir problemas con Windows Update , selecciona Reinstalar ahora . Si esta opción no está disponible, consulta Solucionar problemas reinstalando la versión actual de Windows para obtener más información. Pasos siguientes: Microsoft planea resolver el problema que desencadena el error de instalación en una futura actualización de Windows. Se proporcionará más información cuando esté disponible.",
       "knownIssuesStatus": "open",
       "supersededBy": null,
       "sources": [
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-16T23:43:36.024677Z"
+          "retrievedAt": "2026-12-17T21:44:11.023733Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update",
-          "retrievedAt": "2026-12-16T23:43:40.540431Z"
+          "retrievedAt": "2026-12-17T21:44:16.059069Z"
         }
       ],
       "publicationStatus": "partial",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update",
-        "checkedAt": "2026-12-16T23:43:40.540431Z"
+        "checkedAt": "2026-12-17T21:44:16.059069Z"
       }
     },
     {
@@ -440,19 +440,19 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-16T23:43:36.024677Z"
+          "retrievedAt": "2026-12-17T21:44:11.023733Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5135564-windows-11-26h1-security-update",
-          "retrievedAt": "2026-12-16T23:43:39.746620Z"
+          "retrievedAt": "2026-12-17T21:44:15.141944Z"
         }
       ],
       "publicationStatus": "verified",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5135564-windows-11-26h1-security-update",
-        "checkedAt": "2026-12-16T23:43:39.746620Z"
+        "checkedAt": "2026-12-17T21:44:15.141944Z"
       }
     },
     {
@@ -474,19 +474,19 @@
         {
           "type": "msrc",
           "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-          "retrievedAt": "2026-12-16T23:43:36.024677Z"
+          "retrievedAt": "2026-12-17T21:44:11.023733Z"
         },
         {
           "type": "microsoft-support",
           "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5143578-windows-11-26h1-security-update",
-          "retrievedAt": "2026-12-16T23:43:40.385982Z"
+          "retrievedAt": "2026-12-17T21:44:15.841648Z"
         }
       ],
       "publicationStatus": "partial",
       "verification": {
         "status": "verified",
         "url": "https://support.microsoft.com/es-es/servicing/os/windows-11/2026/12/kb5143578-windows-11-26h1-security-update",
-        "checkedAt": "2026-12-16T23:43:40.385982Z"
+        "checkedAt": "2026-12-17T21:44:15.841648Z"
       }
     }
   ]
